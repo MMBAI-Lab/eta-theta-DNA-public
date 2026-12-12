@@ -4,6 +4,8 @@
 
 # ηθDNA: parameters and tools
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25112700.svg)](https://doi.org/10.5281/zenodo.25112700)
+
 **ηθDNA** is a coarse-grained (CG) DNA force field with near-atomic resolution and explicit electrostatics, compatible with the [SIRAH](https://www.sirahff.com/) force field and the [AMBER](https://ambermd.org/) engine (`pmemd.cuda`). This repository distributes the **ηθDNA 1.0** parameters and the tools to build, simulate and backmap ηθDNA systems.
 
 **Current release: 1.0.1** (model ηθDNA 1.0). See [Versions](#versions) and [How to cite](#how-to-cite).
@@ -330,18 +332,21 @@ In the [web app](https://danslab.xyz/apps/etathetadna/):
 
 ## Versions
 
-Each release is a git tag `vX.Y.Z` of this repository, and [CHANGELOG.md](CHANGELOG.md) lists what changed. The parameter files carry the version of the model in their names (`etatheta-v1.0_*`); files of different model versions are never mixed.
+Each release is a git tag `vX.Y.Z` of this repository, archived on [Zenodo](https://doi.org/10.5281/zenodo.25112700) with a DOI of its own, and [CHANGELOG.md](CHANGELOG.md) lists what changed. The parameter files carry the version of the model in their names (`etatheta-v1.0_*`); files of different model versions are never mixed.
 
-| Release | Model | Date | |
-|---|---|---|---|
-| 1.0.1 | ηθDNA 1.0 | 2026-12-12 | A·T Hoogsteen pair on N7–N3; K⁺ (KW4) to thymine O2 at 2.80 Å; files renamed `etatheta-v1.0_<role>` |
-| 1.0.0 | ηθDNA 1.0 | 2026-11-20 | first version, distributed through the web app; used in the benchmark simulations |
+| Release | Model | Date | DOI | |
+|---|---|---|---|---|
+| 1.0.1 | ηθDNA 1.0 | 2026-12-12 | [10.5281/zenodo.25112701](https://doi.org/10.5281/zenodo.25112701) | A·T Hoogsteen pair on N7–N3; K⁺ (KW4) to thymine O2 at 2.80 Å; files renamed `etatheta-v1.0_<role>` |
+| 1.0.0 | ηθDNA 1.0 | 2026-11-20 | | first version, distributed through the web app; used in the benchmark simulations |
 
 ## How to cite
 
-A manuscript describing ηθDNA is in preparation. Until it is published, please cite the release of this repository you used (`CITATION.cff`, or **Cite this repository** on GitHub) and:
+A manuscript describing ηθDNA is in preparation. Until it is published, please cite the release of this repository you used, by its DOI ([Versions](#versions)), and da Rosa *et al.* (2024):
 
+- da Rosa, G.; Grille, L.; Dans, P. D. ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and tools), version 1.0.1. Zenodo, **2026**. [doi:10.5281/zenodo.25112701](https://doi.org/10.5281/zenodo.25112701)
 - da Rosa, G.; Grille, L.; Dans, P. D. Ramachandran-like Conformational Space for DNA. *J. Chem. Inf. Model.* **2024**, 64 (21), 8339–8348. [doi:10.1021/acs.jcim.4c01294](https://doi.org/10.1021/acs.jcim.4c01294)
+
+[10.5281/zenodo.25112700](https://doi.org/10.5281/zenodo.25112700) is the DOI of all the versions together, and always resolves to the latest. `CITATION.cff` (**Cite this repository** on GitHub) has the same reference.
 
 ηθDNA runs with SIRAH's water, ions and proteins: please cite SIRAH as well ([References](#references)).
 

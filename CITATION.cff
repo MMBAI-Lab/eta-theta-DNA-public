@@ -14,6 +14,7 @@ authors:
   - given-names: Pablo D.
     family-names: Dans
     affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+doi: 10.5281/zenodo.25112700
 license: GPL-3.0-or-later
 repository-code: "https://github.com/MMBAI-Lab/eta-theta-DNA-public"
 url: "https://danslab.xyz/apps/etathetadna/"

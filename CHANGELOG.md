@@ -6,7 +6,7 @@ The parameter files carry the version of the model in their names (`etatheta-v1.
 
 ## [1.0.1] - 2026-12-12
 
-First release in this repository. Model: ηθDNA 1.0. License: GPL-3.0-or-later.
+First release in this repository. Model: ηθDNA 1.0. License: GPL-3.0-or-later. DOI: [10.5281/zenodo.25112701](https://doi.org/10.5281/zenodo.25112701).
 
 ### Force field
 
