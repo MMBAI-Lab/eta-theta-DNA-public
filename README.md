@@ -356,6 +356,8 @@ Copyright © 2026 the ηθDNA authors ([Authors and contact](#authors-and-contac
 
 The ηθDNA parameters and tools are free software: you can redistribute them and/or modify them under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version ([LICENSE](LICENSE), SPDX `GPL-3.0-or-later`). They are distributed in the hope that they will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
+The preprint material in `bioRxiv_v1.0.1/` is distributed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), as on bioRxiv; the GPL applies to the parameters and tools.
+
 ## Third-party content
 
 - `params/frcmod/5_etatheta-v1.0_pairing_lj.frcmod` includes, below the ηθDNA pairing terms, the `LJEDIT` lines of `LJoff_sirah_modified.frcmod`, distributed with SIRAH (without its lipid lines).
