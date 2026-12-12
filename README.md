@@ -375,6 +375,14 @@ The ηθDNA parameters and tools are free software: you can redistribute them an
 
 ## Authors and contact
 
-Gabriela da Rosa, Leandro Grille and Pablo D. Dans: [Molecular Modeling, Bioinformatics & AI](https://danslab.xyz/) (Dans Lab), Department of Biological Sciences, CENUR Litoral Norte, Universidad de la República, and Bioinformatics Unit, Institut Pasteur de Montevideo, Uruguay. With Adrián Roitberg (Department of Chemistry, University of Florida, USA).
+Gabriela da Rosa<sup>1,2,3</sup>, Leandro Grille<sup>1</sup>, Adrián E. Roitberg<sup>4</sup> and Pablo D. Dans<sup>1,5,\*</sup>
+
+1. [Molecular Modeling, Bioinformatics & AI (MMBAI)](https://danslab.xyz/), Department of Biological Sciences, CENUR Litoral Norte, Universidad de la República, Salto, Uruguay.
+2. Unidad Asociada de Microbiología, Instituto de Química Biológica, Facultad de Ciencias, Universidad de la República, Montevideo, Uruguay.
+3. Área Microbiología, DEPBIO, Facultad de Química, Universidad de la República, Montevideo, Uruguay.
+4. Department of Chemistry, University of Florida, Gainesville, Florida, United States.
+5. Bioinformatics Unit, Institut Pasteur de Montevideo, Montevideo, Uruguay.
+
+\* Corresponding author.
 
 Contact: [danslab.xyz/contact](https://danslab.xyz/contact/). Questions and bug reports: [issues](https://github.com/MMBAI-Lab/eta-theta-DNA-public/issues) of this repository.
