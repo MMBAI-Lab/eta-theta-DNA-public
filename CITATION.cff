@@ -7,16 +7,16 @@ date-released: "2026-12-12"
 authors:
   - given-names: Gabriela
     family-names: da Rosa
-    affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+    affiliation: "Molecular Modeling, Bioinformatics & AI (MMBAI), Department of Biological Sciences, CENUR Litoral Norte, Universidad de la República, Salto, Uruguay; Unidad Asociada de Microbiología, Instituto de Química Biológica, Facultad de Ciencias, Universidad de la República, Montevideo, Uruguay; Área Microbiología, DEPBIO, Facultad de Química, Universidad de la República, Montevideo, Uruguay"
   - given-names: Leandro
     family-names: Grille
-    affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+    affiliation: "Molecular Modeling, Bioinformatics & AI (MMBAI), Department of Biological Sciences, CENUR Litoral Norte, Universidad de la República, Salto, Uruguay"
   - given-names: Adrián E.
     family-names: Roitberg
-    affiliation: "Department of Chemistry, University of Florida, Gainesville, Florida, USA"
+    affiliation: "Department of Chemistry, University of Florida, Gainesville, Florida, United States"
   - given-names: Pablo D.
     family-names: Dans
-    affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+    affiliation: "Molecular Modeling, Bioinformatics & AI (MMBAI), Department of Biological Sciences, CENUR Litoral Norte, Universidad de la República, Salto, Uruguay; Bioinformatics Unit, Institut Pasteur de Montevideo, Montevideo, Uruguay"
 doi: 10.5281/zenodo.25112700
 license: GPL-3.0-or-later
 repository-code: "https://github.com/MMBAI-Lab/eta-theta-DNA-public"
