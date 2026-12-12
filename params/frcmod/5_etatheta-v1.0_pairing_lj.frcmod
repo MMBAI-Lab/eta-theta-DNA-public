@@ -1,0 +1,386 @@
++ Off-diagonal LJ interactions (union of LJoff.frcmod v16 + LJoff_sirah_modified.frcmod, without lipids)
+MASS
+
+BOND
+
+ANGL
+
+DIHEDRAL
+
+IMPROP
+
+NONB
+
+LJEDIT
+! =====================================================================
+! Mechanical union (sed/awk, not retyped by hand) of LJoff.frcmod (v16: DNA base
+! pairing, WC/sugar-edge/Hoogsteen) + LJoff_sirah_modified.frcmod (bundled with SIRAH:
+! protein electrolytes/metals/salt bridges/cation-pi, DNA(CG)-protein(CG),
+! multiresolution DNA(CG)-TIP3P, DNA(CG)-ion(atomistic), ion(CG)-TIP3P).
+! REMOVED (lipids): lines 189-192 (ETA/[xPE], phosphatidylethanolamine head) and
+! 239-276 ("Lipid-Protein interactions" block, YT/YF) of the original
+! LJoff_sirah_modified.frcmod -- irrelevant for DNA without membranes.
+! FORMAT WARNING (checked with tleap): 1) the frcmod title is ONE line only; extra
+! "+" lines are read as an invalid keyword; 2) a blank line INSIDE LJEDIT ends the
+! LJEDIT mode and nothing after it is loaded (a latent bug of the original
+! LJoff.frcmod itself, never noticed because it was never tested alone) --
+! hence this file has no blank line between "LJEDIT" and the end.
+! "!" comments inside LJEDIT give a cosmetic warning ("Incomplete LJEDIT
+! line") but do not stop the real data from loading.
+! =====================================================================
+! --- From LJoff.frcmod (v16): DNA base pairing ---
+! =========================
+! Watson–Crick C–G  eps=0.95  (EA=EB=0.97468)
+! Monitors: S4-J6, S3-J1, S2-J2
+! =========================
+S4  J6   1.7000  0.97468   1.5300  0.97468
+S3  J1   1.7000  0.97468   1.7000  0.97468
+S2  J2   1.5300  0.97468   1.7000  0.97468
+! =========================
+! Watson–Crick A–T  eps=0.75  (EA=EB=0.86603)
+! Monitors: D6-M4, D1-M3
+! =========================
+D6  M4   1.7000  0.86603   1.5300  0.86603
+D1  M3   1.7000  0.86603   1.7000  0.86603
+! =========================
+! Watson–Crick G–T  eps=0.60  (EA=EB=0.77460)
+! Monitors: J6-M3, J1-M2
+! =========================
+J6  M3   1.5300  0.77460   1.7000  0.77460
+J1  M2   1.7000  0.77460   1.5300  0.77460
+! =========================
+! Sugar-edge G–A  eps=0.50  (EA=EB=0.70711)
+! Monitor: J2-D3
+! =========================
+J2  D3   1.7000  0.70711   1.7000  0.70711
+! =========================
+! Sugar-edge A–A  eps=0.45  (EA=EB=0.67082)
+! Monitor: D3-D3
+! =========================
+D3  D3   1.7000  0.67082   1.7000  0.67082
+! =========================
+! Hoogsteen G–G  eps=0.45  (EA=EB=0.67082)
+! Monitors: J1-J6, J2-J7
+! =========================
+J1  J6   1.7000  0.67082   1.5300  0.67082
+J2  J7   1.7000  0.67082   1.7000  0.67082
+! =========================
+! Hoogsteen A–T  eps=0.70  (EA=EB=0.83666)
+! Monitors: D7-M3 (N7...H-N3), D6-M4 (N6-H...O4)
+! Fixed 2026-12-10. Since v13 this block had D6-M7 (N6 with the C7 methyl) and
+! D7-M4 (N7 with O4: two acceptors), which are not Hoogsteen contacts. v10 used
+! D7 with M3/M4. Only D7-M3 is listed here: D6-M4 is the same type pair as the
+! A–T WC line above, and LJEDIT allows one value per pair, so the Hoogsteen
+! N6-O4 contact uses the WC value (0.86603).
+! =========================
+D7  M3   1.7000  0.83666   1.7000  0.83666
+! --- From LJoff_sirah_modified.frcmod (bundled with SIRAH) ---
+  ClW    X7      8.97970  0.02390  0.0     0.02390  ; +--< Electrolytic interactions :  ClW  - C7Nk    |:  type1 type2 Rmh[1] Depth[1] Rmh[2] Depth[2] ; ... GROMACS-types
+  ClW    XM      8.97970  0.02390  0.0     0.02390  ; |                                 ClW  - C7Nm    |:
+  ClW    T1      8.97970  0.02390  0.0     0.02390  ; |                                 ClW  - GNz     |:  Rmh = Rmin/2 : Rmin = Rmh[1]+Rmh[2] : Depth = sqrt(Depth[1]*Depth[2])
+  ClW    X5      8.97970  0.02390  0.0     0.02390  ; |                                 ClW  - C5N
+  ClW    ZD      8.97970  0.02390  0.0     0.02390  ; |                                 ClW  - C5N     |:  [HIP]
+  ClW    ZE      8.97970  0.02390  0.0     0.02390  ; |                                 ClW  - C5N     |:  [HIP]
+  ClW    MgX     8.97970  0.02390  0.0     0.02390  ; |
+  ClW    CaX     8.97970  0.02390  0.0     0.02390  ; |
+  ClW    ZX      8.97970  0.02390  0.0     0.02390  ; |                                 ClW  - ZnX
+  NaW    X6      8.97970  0.02390  0.0     0.02390  ; |                                 NaW  - C6O
+  NaW    T2      8.97970  0.02390  0.0     0.02390  ; |                                 NaW  - GOz
+  KW     X6      8.97970  0.02390  0.0     0.02390  ; |                                 KW   - C6O
+  KW     T2      8.97970  0.02390  0.0     0.02390  ; |                                 KW   - GOz
+  MgX    T2      8.97970  0.02390  0.0     0.02390  ; |                                 MgX  - GOz
+  CaX    T2      8.97970  0.02390  0.0     0.02390  ; |                                 CaX  - GOz
+  ZX     T2      8.97970  0.02390  0.0     0.02390  ; +-------->                        ZnX  - GOz
+  MgX    WT      5.05108  0.40631  0.0     0.40631  ; +--< Metallic interactions :
+  CaX    WT      4.82659  0.47801  0.0     0.47801  ; |
+  ZX     WT      6.73477  0.13145  0.0     0.13145  ; |                                 ZnX  - WT
+  ZX     WE      2.35717  0.23901  0.0     0.23901  ; |                                 ZnX  - A5E
+  ZX     WD      2.35717  0.23901  0.0     0.23901  ; |                                 ZnX  - A5D
+  ZX     QS      2.80615  0.17925  0.0     0.17925  ; |                                 ZnX  - P1S
+  ZX     YZ      4.26536  0.23901  0.0     0.23901  ; +-------->                        ZnX  - Y5Sz
+  YZ     WD      3.92862  0.47801  0.0     0.47801  ; +--< New interaction type? :      Y5Sz - A5D     |:  Zn His/ThioCys cluster
+  YZ     WE      3.92862  0.47801  0.0     0.47801  ; |                                 Y5Sz - A5E     |:  Zn His/ThioCys cluster
+  YZ     X7      6.17354  0.07170  0.0     0.07170  ; |                                 Y5Sz   C7Nk    |:  ThioCys-Lys
+  YZ     XM      6.17354  0.07170  0.0     0.07170  ; |                                 Y5Sz   C7Nm    |:  ThioCys-LysMet
+  YZ     X1      5.38782  0.02390  0.0     0.02390  ; |                                 Y5Sz - C1Ck    |:  ThioCys-Lys
+  YZ     X2      6.06130  0.02390  0.0     0.02390  ; |                                 Y5Sz - C2Cr    |:  ThioCys-Arg
+  YZ     X3      6.06130  0.02390  0.0     0.02390  ; |                                 Y5Sz - C3Cr    |:  ThioCys-Arg
+  YZ     X5      6.06130  0.02390  0.0     0.02390  ; +-------->                        Y5Sz - C5N     |:  ThioCys-Arg
+  T2     X7      6.06130  0.02390  0.0     0.02390  ; +--< Salt-bridge interactions :   GOz  - C7Nk
+  T2     XM      6.28579  0.02390  0.0     0.02390  ; |                                 GOz  - C7Nm
+  T2     X1      6.06130  0.02390  0.0     0.02390  ; |                                 GOz  - C1Ck
+  T2     X3      6.06130  0.02390  0.0     0.02390  ; |                                 GOz  - C3Cr
+  T2     X5      6.06130  0.02390  0.0     0.02390  ; |                                 GOz  - C5N
+  T2     ZD      6.06130  0.02390  0.0     0.02390  ; |                                 GOz  - C5N     |:  [HIP]
+  T2     ZE      6.06130  0.02390  0.0     0.02390  ; |                                 GOz  - C5N     |:  [HIP]
+  T2     T1      6.06130  0.02390  0.0     0.02390  ; |                                 GOz  - GNz
+  T1     X6      6.06130  0.02390  0.0     0.02390  ; |                                 GNz  - C6O
+  T1     XD      6.06130  0.02390  0.0     0.02390  ; |                                 GNz  - C4Cd
+  T1     XE      6.06130  0.02390  0.0     0.02390  ; |                                 GNz  - C4Ce
+  T1     YZ      6.06130  0.02390  0.0     0.02390  ; |                                 GNz  - Y5Sz
+  X7     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C7Nk - C6O
+  X7     XD      6.06130  0.02390  0.0     0.02390  ; |                                 C7Nk - C4Cd
+  X7     XE      6.06130  0.02390  0.0     0.02390  ; |                                 C7Nk - C4Ce
+  XM     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C7Nm - C6O
+  XM     XD      6.06130  0.02390  0.0     0.02390  ; |                                 C7Nm - C4Cd
+  XM     XE      6.06130  0.02390  0.0     0.02390  ; |                                 C7Nm - C4Ce
+  X1     XD      6.06130  0.02390  0.0     0.02390  ; |                                 C1Ck - C4Cd
+  X1     XE      6.06130  0.02390  0.0     0.02390  ; |                                 C1Ck - C4Ce
+  X1     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C1Ck - C6O
+  X5     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C6O
+  X5     XD      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C4Cd
+  X5     XE      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C4Ce
+  ZD     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C6O     |:  [HIP]
+  ZD     XD      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C4Cd    |:  [HIP]
+  ZD     XE      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C4Ce    |:  [HIP]
+  ZE     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C6O     |:  [HIP]
+  ZE     XD      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C4Cd    |:  [HIP]
+  ZE     XE      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - C4Ce    |:  [HIP]
+  X3     X6      6.06130  0.02390  0.0     0.02390  ; |                                 C3Cr - C6O
+  X3     XD      4.48985  0.02390  0.0     0.02390  ; |                                 C3Cr - C4Cd
+  X3     XE      4.48985  0.02390  0.0     0.02390  ; |                                 C3Cr - C4Ce
+  X2     PX      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     PA      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     PC      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     PG      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     PT      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     Pa      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     Pc      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     Pg      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X2     Pt      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X3     PX      6.06130  0.02390  0.0     0.02390  ; |                                 C3Cr - PX
+  X3     PA      6.06130  0.02390  0.0     0.02390  ; |   
+  X3     PC      6.06130  0.02390  0.0     0.02390  ; |
+  X3     PG      6.06130  0.02390  0.0     0.02390  ; |
+  X3     PT      6.06130  0.02390  0.0     0.02390  ; |
+  X3     Pa      6.06130  0.02390  0.0     0.02390  ; | 
+  X3     Pc      6.06130  0.02390  0.0     0.02390  ; |
+  X3     Pg      6.06130  0.02390  0.0     0.02390  ; |
+  X3     Pt      6.06130  0.02390  0.0     0.02390  ; |
+  X5     PX      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     PA      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     PC      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     PG      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     PT      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     Pa      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     Pc      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     Pg      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  X5     Pt      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  ZD     PX      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     PA      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     PC      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     PG      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     PT      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     Pa      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     Pc      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     Pg      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZD     Pt      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     PX      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     PA      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     PC      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     PG      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     PT      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     Pa      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     Pc      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     Pg      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     Pt      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  X7     PX      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     PA      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     PC      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     PG      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     PT      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     Pa      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     Pc      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     Pg      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  X7     Pt      6.17354  0.07170  0.0     0.07170  ; |  
+  XM     PX      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     PA      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     PC      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     PG      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     PT      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     Pa      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     Pc      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     Pg      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  XM     Pt      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  X1     PX      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     PA      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     PC      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     PG      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     PT      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     Pa      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     Pc      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     Pg      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  X1     Pt      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  MgX    PX      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    PA      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    PC      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    PG      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    PT      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    Pa      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    Pc      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    Pg      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  MgX    Pt      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  CaX    PX      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    PA      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    PC      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    PG      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    PT      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    Pa      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    Pc      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    Pg      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  CaX    Pt      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  X2     PL      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX
+  X3     PL      6.06130  0.02390  0.0     0.02390  ; |                                 C3Cr - PX
+  X5     PL      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX
+  ZD     PL      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  ZE     PL      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [HIP]
+  X7     PL      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX
+  XM     PL      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX
+  X1     PL      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX
+  MgX    PL      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX
+  CaX    PL      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX
+  X2     PS      6.06130  0.02390  0.0     0.02390  ; |                                 C2Cr - PX      |:  [xPS]
+  X3     PS      6.06130  0.02390  0.0     0.02390  ; |                                 C3Cr - PX      |:  [xPS]
+  X5     PS      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [xPS]
+  ZD     PS      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [xPS][HIP]
+  ZE     PS      6.06130  0.02390  0.0     0.02390  ; |                                 C5N  - PX      |:  [xPS][HIP]
+  X7     PS      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nk - PX      |:  [xPS]
+  XM     PS      6.17354  0.07170  0.0     0.07170  ; |                                 C7Nm - PX      |:  [xPS]
+  X1     PS      5.38782  0.02390  0.0     0.02390  ; |                                 C1Ck - PX      |:  [xPS]
+  MgX    PS      6.28579  0.02390  0.0     0.02390  ; |                                 MgX  - PX      |:  [xPS]
+  CaX    PS      6.28579  0.02390  0.0     0.02390  ; |                                 CaX  - PX      |:  [xPS]
+  X7     W1      4.71434  0.35851  0.0     0.35851  ; +--< Cation-pi interactions :     C7Nk - A1C     |:  (F)
+  X7     WC      4.71434  0.35851  0.0     0.35851  ; |                                 C7Nk - A1Cw    |:  (W)
+  X7     W2      4.71434  0.35851  0.0     0.35851  ; |                                 C7Nk - A2C     |:  (H,F,Y,W)
+  X7     W4      4.71434  0.35851  0.0     0.35851  ; |                                 C7Nk - A4O     |:  (Y)
+  X7     W3      4.71434  0.35851  0.0     0.35851  ; |                                 C7Nk - A3P     |:  (Y)
+  XM     W1      4.26536  0.53776  0.0     0.53776  ; |                                 C7Nm - A1C     |:  (F)
+  XM     WC      4.26536  0.53776  0.0     0.53776  ; |                                 C7Nm - A1Cw    |:  (W)
+  XM     W2      4.26536  0.53776  0.0     0.53776  ; |                                 C7Nm - A2C     |:  (H,F,Y,W)
+  XM     W4      4.26536  0.53776  0.0     0.53776  ; |                                 C7Nm - A4O     |:  (Y)
+  XM     W3      4.26536  0.53776  0.0     0.53776  ; |                                 C7Nm - A3P     |:  (Y)
+  T1     W1      4.71434  0.35851  0.0     0.35851  ; |                                 GNz  - A1C     |:  (F)
+  T1     WC      4.71434  0.35851  0.0     0.35851  ; |                                 GNz  - A1Cw    |:  (W)
+  T1     W2      4.71434  0.35851  0.0     0.35851  ; |                                 GNz  - A2C     |:  (H,F,Y,W)
+  T1     W4      4.71434  0.35851  0.0     0.35851  ; |                                 GNz  - A4O     |:  (Y)
+  T1     W3      4.71434  0.35851  0.0     0.35851  ; +-------->                        GNz  - A3P     |:  (Y)
+  YA     GC      3.81637  0.02390  0.0     0.02390  ; +--< Nearly-atomic interactions : YACa - GC
+  YA     GO      3.59188  0.13384  0.0     0.13384  ; |                                 YACa - GO
+  YA     GN      3.72657  0.02390  0.0     0.02390  ; |                                 YACa - GN
+  YA     YA      3.81637  0.02390  0.0     0.02390  ; |                                 YACa - YACa
+  GC     GC      3.81637  0.02390  0.0     0.02390  ; |
+  GC     GO      3.59188  0.13384  0.0     0.13384  ; |
+  GC     GN      3.72657  0.02390  0.0     0.02390  ; |
+  GO     GO      3.32249  0.02390  0.0     0.02390  ; |
+  GO     GN      3.47963  0.20554  0.0     0.20554  ; |
+  GN     GN      3.64800  0.13384  0.0     0.13384  ; |
+  GO     W1      4.71434  0.02390  0.0     0.02390  ; |                                 GO   - A1C
+  GO     WC      4.71434  0.02390  0.0     0.02390  ; |                                 GO   - A1Cw
+  GC     W1      4.71434  0.02390  0.0     0.02390  ; |                                 GC   - A1C
+  GC     WC      4.71434  0.02390  0.0     0.02390  ; |                                 GC   - A1Cw
+  GN     W1      4.71434  0.02390  0.0     0.02390  ; |                                 GN   - A1C
+  GN     WC      4.71434  0.02390  0.0     0.02390  ; |                                 GN   - A1Cw
+  GO     W4      4.48985  0.19120  0.0     0.19120  ; |                                 GO   - A4O
+  GC     W4      4.48985  0.19120  0.0     0.19120  ; |                                 GC   - A4O
+  GN     W4      4.48985  0.19120  0.0     0.19120  ; |                                 GC   - A4O
+  GO     W3      4.48985  0.19120  0.0     0.19120  ; |                                 GO   - A3P
+  GC     W3      4.48985  0.19120  0.0     0.19120  ; |                                 GC   - A3P
+  GN     W3      4.48985  0.19120  0.0     0.19120  ; |                                 GN   - A3P
+  PX     QP      3.36739  0.16013  0.0     0.16013  ; |                                 PX   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  PA     QP      3.36739  0.16013  0.0     0.16013  ; |                                 PA   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  PC     QP      3.36739  0.16013  0.0     0.16013  ; |                                 PC   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  PG     QP      3.36739  0.16013  0.0     0.16013  ; |                                 PG   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  PT     QP      3.36739  0.16013  0.0     0.16013  ; |                                 PT   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  Pa     QP      3.36739  0.16013  0.0     0.16013  ; |                                 Pa   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  Pc     QP      3.36739  0.16013  0.0     0.16013  ; |                                 Pc   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  Pg     QP      3.36739  0.16013  0.0     0.16013  ; |                                 Pg   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  Pt     QP      3.36739  0.16013  0.0     0.16013  ; +-------->                        Pt   - P2P     |:  (DNA/PTMs) - (SER/THR/CYS)
+  GC     D1      4.48985  0.13145  0.0     0.13145  ; +--< DNA(CG)-Protein(CG) interactions :
+  GC     D2      4.48985  0.13145  0.0     0.13145  ; |
+  GC     D6      4.48985  0.13145  0.0     0.13145  ; |
+  GC     J1      4.48985  0.13145  0.0     0.13145  ; |
+  GC     J2      4.48985  0.13145  0.0     0.13145  ; |
+  GC     J6      4.48985  0.13145  0.0     0.13145  ; |
+  GC     M2      4.48985  0.13145  0.0     0.13145  ; |
+  GC     M3      4.48985  0.13145  0.0     0.13145  ; |
+  GC     M4      4.48985  0.13145  0.0     0.13145  ; |
+  GC     S2      4.48985  0.13145  0.0     0.13145  ; |
+  GC     S3      4.48985  0.13145  0.0     0.13145  ; |
+  GC     S4      4.48985  0.13145  0.0     0.13145  ; |
+  GN     D1      4.48985  0.13145  0.0     0.13145  ; |
+  GN     D2      4.48985  0.13145  0.0     0.13145  ; |
+  GN     D6      4.48985  0.13145  0.0     0.13145  ; |
+  GN     J1      4.48985  0.13145  0.0     0.13145  ; |
+  GN     J2      4.48985  0.13145  0.0     0.13145  ; |
+  GN     J6      4.48985  0.13145  0.0     0.13145  ; |
+  GN     M2      4.48985  0.13145  0.0     0.13145  ; |
+  GN     M3      4.48985  0.13145  0.0     0.13145  ; |
+  GN     M4      4.48985  0.13145  0.0     0.13145  ; |
+  GN     S2      4.48985  0.13145  0.0     0.13145  ; |
+  GN     S3      4.48985  0.13145  0.0     0.13145  ; |
+  GN     S4      4.48985  0.13145  0.0     0.13145  ; |
+  GO     D1      4.48985  0.13145  0.0     0.13145  ; |
+  GO     D2      4.48985  0.13145  0.0     0.13145  ; |
+  GO     D6      4.48985  0.13145  0.0     0.13145  ; |
+  GO     J1      4.48985  0.13145  0.0     0.13145  ; |
+  GO     J2      4.48985  0.13145  0.0     0.13145  ; |
+  GO     J6      4.48985  0.13145  0.0     0.13145  ; |
+  GO     M2      4.48985  0.13145  0.0     0.13145  ; |
+  GO     M3      4.48985  0.13145  0.0     0.13145  ; |
+  GO     M4      4.48985  0.13145  0.0     0.13145  ; |
+  GO     S2      4.48985  0.13145  0.0     0.13145  ; |
+  GO     S3      4.48985  0.13145  0.0     0.13145  ; |
+  GO     S4      4.48985  0.13145  0.0     0.13145  ; +-------->
+  PX     OW      4.76517  0.11992  0.0     0.11992  ; +--< Multiresolution : DNA(CG)-TIP3P interactions equal to KX-WT interaction
+  PA     OW      4.76517  0.11992  0.0     0.11992  ; |
+  PG     OW      4.76517  0.11992  0.0     0.11992  ; |
+  PC     OW      4.76517  0.11992  0.0     0.11992  ; |
+  PT     OW      4.76517  0.11992  0.0     0.11992  ; |
+  Pa     OW      4.76517  0.11992  0.0     0.11992  ; |
+  Pg     OW      4.76517  0.11992  0.0     0.11992  ; |
+  Pc     OW      4.76517  0.11992  0.0     0.11992  ; |
+  Pt     OW      4.76517  0.11992  0.0     0.11992  ; |
+  KX     OW      4.76517  0.11992  0.0     0.11992  ; |
+  KN     OW      4.76517  0.11992  0.0     0.11992  ; |
+  D1     OW      4.76517  0.11992  0.0     0.11992  ; |
+  D2     OW      4.76517  0.11992  0.0     0.11992  ; |
+  D6     OW      4.76517  0.11992  0.0     0.11992  ; |
+  J1     OW      4.76517  0.11992  0.0     0.11992  ; |
+  J2     OW      4.76517  0.11992  0.0     0.11992  ; |
+  J6     OW      4.76517  0.11992  0.0     0.11992  ; |
+  M2     OW      4.76517  0.11992  0.0     0.11992  ; |
+  M3     OW      4.76517  0.11992  0.0     0.11992  ; |
+  M4     OW      4.76517  0.11992  0.0     0.11992  ; |
+  S2     OW      4.76517  0.11992  0.0     0.11992  ; |
+  S3     OW      4.76517  0.11992  0.0     0.11992  ; |
+  S4     OW      4.76517  0.11992  0.0     0.11992  ; |
+  PX     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  PX     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  PX     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW
+  PA     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  PA     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  PA     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW
+  PG     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  PG     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  PG     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW
+  PC     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  PC     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  PC     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW  
+  PT     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  PT     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  PT     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW
+  Pa     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  Pa     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  Pa     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW
+  Pg     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  Pg     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  Pg     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW
+  Pc     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  Pc     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  Pc     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-ClW  
+  Pt     Na+     5.85513  0.16214  0.0     0.16214  ; |< DNA(CG)-ion(atomic) interactions equal to PX-NaW
+  Pt     K+      6.21994  0.16214  0.0     0.16214  ; |                                   equal to PX-KW
+  Pt     Cl-     6.41637  0.16214  0.0     0.16214  ; |                                   equal to PX-Cl
+  NaW    OW      5.31760  0.14294  0.0     0.14294  ; |< Ions(CG)-TIP3P interactions
+  KW     OW      5.63132  0.14290  0.0     0.14290  ; |
+  ClW    OW      5.73266  0.14294  0.0     0.14294  ; +-------->

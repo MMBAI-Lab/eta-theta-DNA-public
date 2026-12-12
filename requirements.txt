@@ -1,0 +1,4 @@
+# Python 3.8 or later
+parmed>=4.0
+pdb2pqr>=3.6
+numpy>=1.20

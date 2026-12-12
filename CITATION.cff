@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use the ηθDNA parameters or tools, please cite the release you used as below, and da Rosa, Grille & Dans (2024)."
+type: software
+title: "ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and tools)"
+version: "1.0.1"
+date-released: "2026-12-12"
+authors:
+  - given-names: Gabriela
+    family-names: da Rosa
+    affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+  - given-names: Leandro
+    family-names: Grille
+    affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+  - given-names: Pablo D.
+    family-names: Dans
+    affiliation: "Universidad de la República (CENUR Litoral Norte) and Institut Pasteur de Montevideo, Uruguay"
+repository-code: "https://github.com/MMBAI-Lab/eta-theta-DNA-public"
+url: "https://danslab.xyz/apps/etathetadna/"
+abstract: >-
+  ηθDNA is a coarse-grained DNA force field with near-atomic resolution and
+  explicit electrostatics, compatible with the SIRAH force field and the AMBER
+  engine. Its backbone energy is a per-base correction map fitted to the
+  experimental η–θ map of DNA. This repository holds the ηθDNA 1.0 parameters
+  and the tools to build, simulate and backmap ηθDNA systems.
+keywords:
+  - DNA
+  - coarse-grained
+  - force field
+  - molecular dynamics
+  - AMBER
+  - SIRAH
+  - CMAP
+  - G-quadruplex
+  - Z-DNA
+references:
+  - type: article
+    authors:
+      - given-names: Gabriela
+        family-names: da Rosa
+      - given-names: Leandro
+        family-names: Grille
+      - given-names: Pablo D.
+        family-names: Dans
+    title: "Ramachandran-like Conformational Space for DNA"
+    journal: "Journal of Chemical Information and Modeling"
+    year: 2024
+    volume: 64
+    issue: "21"
+    start: 8339
+    end: 8348
+    doi: "10.1021/acs.jcim.4c01294"

@@ -1,0 +1,618 @@
+etatheta-v1.0 repeat junctions: bonds and angles for canonical/repeat type combinations (P/K vs Pa/Ka, Pg/Kg, Pc/Kc, Pt/Kt)
+!
+! Repeat residues (DA1, DG1, DC1, DT1) use lowercase P/K types, and they alternate
+! with canonical residues in runs of identical bases. The type combinations at those
+! junctions (e.g. Kg-PG, NG-Kg-PG, KG-Pg-KG) are not all in files 1-3. This file
+! supplies them.
+!
+! What reaches the topology:
+!  - BOND: 72 K-P bonds; 21 are not defined in files 1-3, and the other 51 repeat their values.
+!  - ANGLE: 320 angles; 191 are not defined in files 1-3, 126 repeat their values, and 3
+!    change them: NG-Kg-PG and NG-KG-Pg (86.8 -> 89.0), NC-KC-Pc (86.8 -> 88.0).
+!    The two guanine angles are overridden later by cg_dna/topology.py (kn5), which sets
+!    the guanine N-K-P angles atom by atom (89.0 with its own P, 86.8 with the next P).
+!    NC-KC-Pc stays at 88.0: the N-K-P(i+1) angle of a canonical C followed by a repeat C.
+!    Atom types cannot tell the own P from the next P, so this angle, and the equivalent
+!    ones of A and T, take the own-P value (see the note on type degeneracy in the SI).
+!    topology.py then resets the force constants of the junction angles to 20 (10 for
+!    the guanine N-K-P angles set by kn5).
+!  - DIHE: every torsion here has a P-K or K-N central bond. None reaches the energy:
+!    cg_dna/cmap.py sets every torsion on those bonds to 0 after tleap (the eta/theta and
+!    phi/chi CMAPs replace them). They are kept for completeness.
+!
+MASS
+
+BOND
+KG-PG   50.  3.90
+KG-Pg   50.  3.90
+Kg-PG   50.  3.90
+Kg-Pg   50.  3.90
+KG-PC   50.  3.90
+KG-Pc   50.  3.90
+Kg-PC   50.  3.90
+Kg-Pc   50.  3.90
+KG-PA   50.  3.90
+KG-Pa   50.  3.90
+Kg-PA   50.  3.90
+Kg-Pa   50.  3.90
+KG-PT   50.  3.90
+KG-Pt   50.  3.90
+Kg-PT   50.  3.90
+Kg-Pt   50.  3.90
+KC-PG   50.  3.90
+KC-Pg   50.  3.90
+Kc-PG   50.  3.90
+Kc-Pg   50.  3.90
+KC-PC   50.  3.90
+KC-Pc   50.  3.90
+Kc-PC   50.  3.90
+Kc-Pc   50.  3.90
+KC-PA   50.  3.90
+KC-Pa   50.  3.90
+Kc-PA   50.  3.90
+Kc-Pa   50.  3.90
+KC-PT   50.  3.90
+KC-Pt   50.  3.90
+Kc-PT   50.  3.90
+Kc-Pt   50.  3.90
+KA-PG   50.  3.90
+KA-Pg   50.  3.90
+Ka-PG   50.  3.90
+Ka-Pg   50.  3.90
+KA-PC   50.  3.90
+KA-Pc   50.  3.90
+Ka-PC   50.  3.90
+Ka-Pc   50.  3.90
+KA-PA   50.  3.90
+KA-Pa   50.  3.90
+Ka-PA   50.  3.90
+Ka-Pa   50.  3.90
+KA-PT   50.  3.90
+KA-Pt   50.  3.90
+Ka-PT   50.  3.90
+Ka-Pt   50.  3.90
+KT-PG   50.  3.90
+KT-Pg   50.  3.90
+Kt-PG   50.  3.90
+Kt-Pg   50.  3.90
+KT-PC   50.  3.90
+KT-Pc   50.  3.90
+Kt-PC   50.  3.90
+Kt-Pc   50.  3.90
+KT-PA   50.  3.90
+KT-Pa   50.  3.90
+Kt-PA   50.  3.90
+Kt-Pa   50.  3.90
+KT-PT   50.  3.90
+KT-Pt   50.  3.90
+Kt-PT   50.  3.90
+Kt-Pt   50.  3.90
+KG-NG   50.  3.50
+Kg-NG   50.  3.50
+KC-NC   50.  3.50
+Kc-NC   50.  3.50
+KA-NA   50.  3.50
+Ka-NA   50.  3.50
+KT-NT   50.  3.50
+Kt-NT   50.  3.50
+
+ANGLE
+PG-KG-NG   70.0  89.00
+PG-Kg-NG   70.0  89.00
+Pg-KG-NG   70.0  89.00
+Pg-Kg-NG   70.0  89.00
+KG-NG-J3   70.0  118.30
+Kg-NG-J3   70.0  118.30
+KG-NG-J7   70.0  132.00
+Kg-NG-J7   70.0  132.00
+PC-KC-NC   70.0  88.00
+PC-Kc-NC   70.0  88.00
+Pc-KC-NC   70.0  88.00
+Pc-Kc-NC   70.0  88.00
+KC-NC-S2   70.0  110.00
+Kc-NC-S2   70.0  110.00
+KC-NC-S5   70.0  103.70
+Kc-NC-S5   70.0  103.70
+PA-KA-NA   70.0  94.50
+PA-Ka-NA   70.0  94.50
+Pa-KA-NA   70.0  94.50
+Pa-Ka-NA   70.0  94.50
+KA-NA-D3   70.0  119.40
+Ka-NA-D3   70.0  119.40
+KA-NA-D7   70.0  132.00
+Ka-NA-D7   70.0  132.00
+PT-KT-NT   70.0  88.80
+PT-Kt-NT   70.0  88.80
+Pt-KT-NT   70.0  88.80
+Pt-Kt-NT   70.0  88.80
+KT-NT-M2   70.0  111.30
+Kt-NT-M2   70.0  111.30
+KT-NT-M7   70.0  111.30
+Kt-NT-M7   70.0  111.30
+KG-PG-KG   70.0  95.00
+KG-PG-Kg   70.0  95.00
+KG-Pg-KG   70.0  95.00
+KG-Pg-Kg   70.0  95.00
+Kg-PG-Kg   70.0  95.00
+Kg-Pg-Kg   70.0  95.00
+PG-KG-PG   70.0  113.00
+PG-KG-Pg   70.0  113.00
+PG-Kg-PG   70.0  113.00
+PG-Kg-Pg   70.0  113.00
+Pg-KG-Pg   70.0  113.00
+Pg-Kg-Pg   70.0  113.00
+KG-PC-KC   70.0  95.00
+KG-PC-Kc   70.0  95.00
+KG-Pc-KC   70.0  95.00
+KG-Pc-Kc   70.0  95.00
+Kg-PC-KC   70.0  95.00
+Kg-PC-Kc   70.0  95.00
+Kg-Pc-KC   70.0  95.00
+Kg-Pc-Kc   70.0  95.00
+PG-KG-PC   70.0  113.00
+PG-KG-Pc   70.0  113.00
+PG-Kg-PC   70.0  113.00
+PG-Kg-Pc   70.0  113.00
+Pg-KG-PC   70.0  113.00
+Pg-KG-Pc   70.0  113.00
+Pg-Kg-PC   70.0  113.00
+Pg-Kg-Pc   70.0  113.00
+NG-KG-PC   70.0  86.80
+NG-KG-Pc   70.0  86.80
+NG-Kg-PC   70.0  86.80
+NG-Kg-Pc   70.0  86.80
+KG-PA-KA   70.0  95.00
+KG-PA-Ka   70.0  95.00
+KG-Pa-KA   70.0  95.00
+KG-Pa-Ka   70.0  95.00
+Kg-PA-KA   70.0  95.00
+Kg-PA-Ka   70.0  95.00
+Kg-Pa-KA   70.0  95.00
+Kg-Pa-Ka   70.0  95.00
+PG-KG-PA   70.0  113.00
+PG-KG-Pa   70.0  113.00
+PG-Kg-PA   70.0  113.00
+PG-Kg-Pa   70.0  113.00
+Pg-KG-PA   70.0  113.00
+Pg-KG-Pa   70.0  113.00
+Pg-Kg-PA   70.0  113.00
+Pg-Kg-Pa   70.0  113.00
+NG-KG-PA   70.0  86.80
+NG-KG-Pa   70.0  86.80
+NG-Kg-PA   70.0  86.80
+NG-Kg-Pa   70.0  86.80
+KG-PT-KT   70.0  95.00
+KG-PT-Kt   70.0  95.00
+KG-Pt-KT   70.0  95.00
+KG-Pt-Kt   70.0  95.00
+Kg-PT-KT   70.0  95.00
+Kg-PT-Kt   70.0  95.00
+Kg-Pt-KT   70.0  95.00
+Kg-Pt-Kt   70.0  95.00
+PG-KG-PT   70.0  113.00
+PG-KG-Pt   70.0  113.00
+PG-Kg-PT   70.0  113.00
+PG-Kg-Pt   70.0  113.00
+Pg-KG-PT   70.0  113.00
+Pg-KG-Pt   70.0  113.00
+Pg-Kg-PT   70.0  113.00
+Pg-Kg-Pt   70.0  113.00
+NG-KG-PT   70.0  86.80
+NG-KG-Pt   70.0  86.80
+NG-Kg-PT   70.0  86.80
+NG-Kg-Pt   70.0  86.80
+KC-PG-KG   70.0  95.00
+KC-PG-Kg   70.0  95.00
+KC-Pg-KG   70.0  95.00
+KC-Pg-Kg   70.0  95.00
+Kc-PG-KG   70.0  95.00
+Kc-PG-Kg   70.0  95.00
+Kc-Pg-KG   70.0  95.00
+Kc-Pg-Kg   70.0  95.00
+PC-KC-PG   70.0  113.00
+PC-KC-Pg   70.0  113.00
+PC-Kc-PG   70.0  113.00
+PC-Kc-Pg   70.0  113.00
+Pc-KC-PG   70.0  113.00
+Pc-KC-Pg   70.0  113.00
+Pc-Kc-PG   70.0  113.00
+Pc-Kc-Pg   70.0  113.00
+NC-KC-PG   70.0  86.80
+NC-KC-Pg   70.0  86.80
+NC-Kc-PG   70.0  86.80
+NC-Kc-Pg   70.0  86.80
+KC-PC-KC   70.0  95.00
+KC-PC-Kc   70.0  95.00
+KC-Pc-KC   70.0  95.00
+KC-Pc-Kc   70.0  95.00
+Kc-PC-Kc   70.0  95.00
+Kc-Pc-Kc   70.0  95.00
+PC-KC-PC   70.0  113.00
+PC-KC-Pc   70.0  113.00
+PC-Kc-PC   70.0  113.00
+PC-Kc-Pc   70.0  113.00
+Pc-KC-Pc   70.0  113.00
+Pc-Kc-Pc   70.0  113.00
+KC-PA-KA   70.0  95.00
+KC-PA-Ka   70.0  95.00
+KC-Pa-KA   70.0  95.00
+KC-Pa-Ka   70.0  95.00
+Kc-PA-KA   70.0  95.00
+Kc-PA-Ka   70.0  95.00
+Kc-Pa-KA   70.0  95.00
+Kc-Pa-Ka   70.0  95.00
+PC-KC-PA   70.0  113.00
+PC-KC-Pa   70.0  113.00
+PC-Kc-PA   70.0  113.00
+PC-Kc-Pa   70.0  113.00
+Pc-KC-PA   70.0  113.00
+Pc-KC-Pa   70.0  113.00
+Pc-Kc-PA   70.0  113.00
+Pc-Kc-Pa   70.0  113.00
+NC-KC-PA   70.0  86.80
+NC-KC-Pa   70.0  86.80
+NC-Kc-PA   70.0  86.80
+NC-Kc-Pa   70.0  86.80
+KC-PT-KT   70.0  95.00
+KC-PT-Kt   70.0  95.00
+KC-Pt-KT   70.0  95.00
+KC-Pt-Kt   70.0  95.00
+Kc-PT-KT   70.0  95.00
+Kc-PT-Kt   70.0  95.00
+Kc-Pt-KT   70.0  95.00
+Kc-Pt-Kt   70.0  95.00
+PC-KC-PT   70.0  113.00
+PC-KC-Pt   70.0  113.00
+PC-Kc-PT   70.0  113.00
+PC-Kc-Pt   70.0  113.00
+Pc-KC-PT   70.0  113.00
+Pc-KC-Pt   70.0  113.00
+Pc-Kc-PT   70.0  113.00
+Pc-Kc-Pt   70.0  113.00
+NC-KC-PT   70.0  86.80
+NC-KC-Pt   70.0  86.80
+NC-Kc-PT   70.0  86.80
+NC-Kc-Pt   70.0  86.80
+KA-PG-KG   70.0  95.00
+KA-PG-Kg   70.0  95.00
+KA-Pg-KG   70.0  95.00
+KA-Pg-Kg   70.0  95.00
+Ka-PG-KG   70.0  95.00
+Ka-PG-Kg   70.0  95.00
+Ka-Pg-KG   70.0  95.00
+Ka-Pg-Kg   70.0  95.00
+PA-KA-PG   70.0  113.00
+PA-KA-Pg   70.0  113.00
+PA-Ka-PG   70.0  113.00
+PA-Ka-Pg   70.0  113.00
+Pa-KA-PG   70.0  113.00
+Pa-KA-Pg   70.0  113.00
+Pa-Ka-PG   70.0  113.00
+Pa-Ka-Pg   70.0  113.00
+NA-KA-PG   70.0  86.80
+NA-KA-Pg   70.0  86.80
+NA-Ka-PG   70.0  86.80
+NA-Ka-Pg   70.0  86.80
+KA-PC-KC   70.0  95.00
+KA-PC-Kc   70.0  95.00
+KA-Pc-KC   70.0  95.00
+KA-Pc-Kc   70.0  95.00
+Ka-PC-KC   70.0  95.00
+Ka-PC-Kc   70.0  95.00
+Ka-Pc-KC   70.0  95.00
+Ka-Pc-Kc   70.0  95.00
+PA-KA-PC   70.0  113.00
+PA-KA-Pc   70.0  113.00
+PA-Ka-PC   70.0  113.00
+PA-Ka-Pc   70.0  113.00
+Pa-KA-PC   70.0  113.00
+Pa-KA-Pc   70.0  113.00
+Pa-Ka-PC   70.0  113.00
+Pa-Ka-Pc   70.0  113.00
+NA-KA-PC   70.0  86.80
+NA-KA-Pc   70.0  86.80
+NA-Ka-PC   70.0  86.80
+NA-Ka-Pc   70.0  86.80
+KA-PA-KA   70.0  95.00
+KA-PA-Ka   70.0  95.00
+KA-Pa-KA   70.0  95.00
+KA-Pa-Ka   70.0  95.00
+Ka-PA-Ka   70.0  95.00
+Ka-Pa-Ka   70.0  95.00
+PA-KA-PA   70.0  113.00
+PA-KA-Pa   70.0  113.00
+PA-Ka-PA   70.0  113.00
+PA-Ka-Pa   70.0  113.00
+Pa-KA-Pa   70.0  113.00
+Pa-Ka-Pa   70.0  113.00
+KA-PT-KT   70.0  95.00
+KA-PT-Kt   70.0  95.00
+KA-Pt-KT   70.0  95.00
+KA-Pt-Kt   70.0  95.00
+Ka-PT-KT   70.0  95.00
+Ka-PT-Kt   70.0  95.00
+Ka-Pt-KT   70.0  95.00
+Ka-Pt-Kt   70.0  95.00
+NA-KA-PT   70.0  86.80
+NA-KA-Pt   70.0  86.80
+NA-Ka-PT   70.0  86.80
+NA-Ka-Pt   70.0  86.80
+PA-KA-PT   70.0  113.00
+PA-KA-Pt   70.0  113.00
+PA-Ka-PT   70.0  113.00
+PA-Ka-Pt   70.0  113.00
+Pa-KA-PT   70.0  113.00
+Pa-KA-Pt   70.0  113.00
+Pa-Ka-PT   70.0  113.00
+Pa-Ka-Pt   70.0  113.00
+KT-PG-KG   70.0  95.10
+KT-PG-Kg   70.0  95.10
+KT-Pg-KG   70.0  95.10
+KT-Pg-Kg   70.0  95.10
+Kt-PG-KG   70.0  95.10
+Kt-PG-Kg   70.0  95.10
+Kt-Pg-KG   70.0  95.10
+Kt-Pg-Kg   70.0  95.10
+PT-KT-PG   70.0  113.00
+PT-KT-Pg   70.0  113.00
+PT-Kt-PG   70.0  113.00
+PT-Kt-Pg   70.0  113.00
+Pt-KT-PG   70.0  113.00
+Pt-KT-Pg   70.0  113.00
+Pt-Kt-PG   70.0  113.00
+Pt-Kt-Pg   70.0  113.00
+NT-KT-PG   70.0  86.80
+NT-KT-Pg   70.0  86.80
+NT-Kt-PG   70.0  86.80
+NT-Kt-Pg   70.0  86.80
+KT-PC-KC   70.0  95.00
+KT-PC-Kc   70.0  95.00
+KT-Pc-KC   70.0  95.00
+KT-Pc-Kc   70.0  95.00
+Kt-PC-KC   70.0  95.00
+Kt-PC-Kc   70.0  95.00
+Kt-Pc-KC   70.0  95.00
+Kt-Pc-Kc   70.0  95.00
+PT-KT-PC   70.0  113.00
+PT-KT-Pc   70.0  113.00
+PT-Kt-PC   70.0  113.00
+PT-Kt-Pc   70.0  113.00
+Pt-KT-PC   70.0  113.00
+Pt-KT-Pc   70.0  113.00
+Pt-Kt-PC   70.0  113.00
+Pt-Kt-Pc   70.0  113.00
+NT-KT-PC   70.0  86.80
+NT-KT-Pc   70.0  86.80
+NT-Kt-PC   70.0  86.80
+NT-Kt-Pc   70.0  86.80
+KT-PA-KA   70.0  95.00
+KT-PA-Ka   70.0  95.00
+KT-Pa-KA   70.0  95.00
+KT-Pa-Ka   70.0  95.00
+Kt-PA-KA   70.0  95.00
+Kt-PA-Ka   70.0  95.00
+Kt-Pa-KA   70.0  95.00
+Kt-Pa-Ka   70.0  95.00
+PT-KT-PA   70.0  113.00
+PT-KT-Pa   70.0  113.00
+PT-Kt-PA   70.0  113.00
+PT-Kt-Pa   70.0  113.00
+Pt-KT-PA   70.0  113.00
+Pt-KT-Pa   70.0  113.00
+Pt-Kt-PA   70.0  113.00
+Pt-Kt-Pa   70.0  113.00
+NT-KT-PA   70.0  86.80
+NT-KT-Pa   70.0  86.80
+NT-Kt-PA   70.0  86.80
+NT-Kt-Pa   70.0  86.80
+KT-PT-KT   70.0  95.00
+KT-PT-Kt   70.0  95.00
+KT-Pt-KT   70.0  95.00
+KT-Pt-Kt   70.0  95.00
+Kt-PT-Kt   70.0  95.00
+Kt-Pt-Kt   70.0  95.00
+PT-KT-PT   70.0  113.00
+PT-KT-Pt   70.0  113.00
+PT-Kt-PT   70.0  113.00
+PT-Kt-Pt   70.0  113.00
+Pt-KT-Pt   70.0  113.00
+Pt-Kt-Pt   70.0  113.00
+
+DIHE
+X -PA-KA-X    1  0.0  0.0  1.
+X -KA-PA-X    1  0.0  0.0  1.
+X -PA-KC-X    1  0.0  0.0  1.
+X -KC-PA-X    1  0.0  0.0  1.
+X -PA-KG-X    1  0.0  0.0  1.
+X -KG-PA-X    1  0.0  0.0  1.
+X -PA-KT-X    1  0.0  0.0  1.
+X -KT-PA-X    1  0.0  0.0  1.
+X -PA-Ka-X    1  0.0  0.0  1.
+X -Ka-PA-X    1  0.0  0.0  1.
+X -PA-Kc-X    1  0.0  0.0  1.
+X -Kc-PA-X    1  0.0  0.0  1.
+X -PA-Kg-X    1  0.0  0.0  1.
+X -Kg-PA-X    1  0.0  0.0  1.
+X -PA-Kt-X    1  0.0  0.0  1.
+X -Kt-PA-X    1  0.0  0.0  1.
+X -PC-KA-X    1  0.0  0.0  1.
+X -KA-PC-X    1  0.0  0.0  1.
+X -PC-KC-X    1  0.0  0.0  1.
+X -KC-PC-X    1  0.0  0.0  1.
+X -PC-KG-X    1  0.0  0.0  1.
+X -KG-PC-X    1  0.0  0.0  1.
+X -PC-KT-X    1  0.0  0.0  1.
+X -KT-PC-X    1  0.0  0.0  1.
+X -PC-Ka-X    1  0.0  0.0  1.
+X -Ka-PC-X    1  0.0  0.0  1.
+X -PC-Kc-X    1  0.0  0.0  1.
+X -Kc-PC-X    1  0.0  0.0  1.
+X -PC-Kg-X    1  0.0  0.0  1.
+X -Kg-PC-X    1  0.0  0.0  1.
+X -PC-Kt-X    1  0.0  0.0  1.
+X -Kt-PC-X    1  0.0  0.0  1.
+X -PG-KA-X    1  0.0  0.0  1.
+X -KA-PG-X    1  0.0  0.0  1.
+X -PG-KC-X    1  0.0  0.0  1.
+X -KC-PG-X    1  0.0  0.0  1.
+X -PG-KG-X    1  0.0  0.0  1.
+X -KG-PG-X    1  0.0  0.0  1.
+X -PG-KT-X    1  0.0  0.0  1.
+X -KT-PG-X    1  0.0  0.0  1.
+X -PG-Ka-X    1  0.0  0.0  1.
+X -Ka-PG-X    1  0.0  0.0  1.
+X -PG-Kc-X    1  0.0  0.0  1.
+X -Kc-PG-X    1  0.0  0.0  1.
+X -PG-Kg-X    1  0.0  0.0  1.
+X -Kg-PG-X    1  0.0  0.0  1.
+X -PG-Kt-X    1  0.0  0.0  1.
+X -Kt-PG-X    1  0.0  0.0  1.
+X -PT-KA-X    1  0.0  0.0  1.
+X -KA-PT-X    1  0.0  0.0  1.
+X -PT-KC-X    1  0.0  0.0  1.
+X -KC-PT-X    1  0.0  0.0  1.
+X -PT-KG-X    1  0.0  0.0  1.
+X -KG-PT-X    1  0.0  0.0  1.
+X -PT-KT-X    1  0.0  0.0  1.
+X -KT-PT-X    1  0.0  0.0  1.
+X -PT-Ka-X    1  0.0  0.0  1.
+X -Ka-PT-X    1  0.0  0.0  1.
+X -PT-Kc-X    1  0.0  0.0  1.
+X -Kc-PT-X    1  0.0  0.0  1.
+X -PT-Kg-X    1  0.0  0.0  1.
+X -Kg-PT-X    1  0.0  0.0  1.
+X -PT-Kt-X    1  0.0  0.0  1.
+X -Kt-PT-X    1  0.0  0.0  1.
+X -Pa-KA-X    1  0.0  0.0  1.
+X -KA-Pa-X    1  0.0  0.0  1.
+X -Pa-KC-X    1  0.0  0.0  1.
+X -KC-Pa-X    1  0.0  0.0  1.
+X -Pa-KG-X    1  0.0  0.0  1.
+X -KG-Pa-X    1  0.0  0.0  1.
+X -Pa-KT-X    1  0.0  0.0  1.
+X -KT-Pa-X    1  0.0  0.0  1.
+X -Pa-Ka-X    1  0.0  0.0  1.
+X -Ka-Pa-X    1  0.0  0.0  1.
+X -Pa-Kc-X    1  0.0  0.0  1.
+X -Kc-Pa-X    1  0.0  0.0  1.
+X -Pa-Kg-X    1  0.0  0.0  1.
+X -Kg-Pa-X    1  0.0  0.0  1.
+X -Pa-Kt-X    1  0.0  0.0  1.
+X -Kt-Pa-X    1  0.0  0.0  1.
+X -Pc-KA-X    1  0.0  0.0  1.
+X -KA-Pc-X    1  0.0  0.0  1.
+X -Pc-KC-X    1  0.0  0.0  1.
+X -KC-Pc-X    1  0.0  0.0  1.
+X -Pc-KG-X    1  0.0  0.0  1.
+X -KG-Pc-X    1  0.0  0.0  1.
+X -Pc-KT-X    1  0.0  0.0  1.
+X -KT-Pc-X    1  0.0  0.0  1.
+X -Pc-Ka-X    1  0.0  0.0  1.
+X -Ka-Pc-X    1  0.0  0.0  1.
+X -Pc-Kc-X    1  0.0  0.0  1.
+X -Kc-Pc-X    1  0.0  0.0  1.
+X -Pc-Kg-X    1  0.0  0.0  1.
+X -Kg-Pc-X    1  0.0  0.0  1.
+X -Pc-Kt-X    1  0.0  0.0  1.
+X -Kt-Pc-X    1  0.0  0.0  1.
+X -Pg-KA-X    1  0.0  0.0  1.
+X -KA-Pg-X    1  0.0  0.0  1.
+X -Pg-KC-X    1  0.0  0.0  1.
+X -KC-Pg-X    1  0.0  0.0  1.
+X -Pg-KG-X    1  0.0  0.0  1.
+X -KG-Pg-X    1  0.0  0.0  1.
+X -Pg-KT-X    1  0.0  0.0  1.
+X -KT-Pg-X    1  0.0  0.0  1.
+X -Pg-Ka-X    1  0.0  0.0  1.
+X -Ka-Pg-X    1  0.0  0.0  1.
+X -Pg-Kc-X    1  0.0  0.0  1.
+X -Kc-Pg-X    1  0.0  0.0  1.
+X -Pg-Kg-X    1  0.0  0.0  1.
+X -Kg-Pg-X    1  0.0  0.0  1.
+X -Pg-Kt-X    1  0.0  0.0  1.
+X -Kt-Pg-X    1  0.0  0.0  1.
+X -Pt-KA-X    1  0.0  0.0  1.
+X -KA-Pt-X    1  0.0  0.0  1.
+X -Pt-KC-X    1  0.0  0.0  1.
+X -KC-Pt-X    1  0.0  0.0  1.
+X -Pt-KG-X    1  0.0  0.0  1.
+X -KG-Pt-X    1  0.0  0.0  1.
+X -Pt-KT-X    1  0.0  0.0  1.
+X -KT-Pt-X    1  0.0  0.0  1.
+X -Pt-Ka-X    1  0.0  0.0  1.
+X -Ka-Pt-X    1  0.0  0.0  1.
+X -Pt-Kc-X    1  0.0  0.0  1.
+X -Kc-Pt-X    1  0.0  0.0  1.
+X -Pt-Kg-X    1  0.0  0.0  1.
+X -Kg-Pt-X    1  0.0  0.0  1.
+X -Pt-Kt-X    1  0.0  0.0  1.
+X -Kt-Pt-X    1  0.0  0.0  1.
+J3-NG-Kg-PA    1  10.  -16.00  2.
+J3-NG-Kg-PC    1  10.  -16.00  2.
+J3-NG-Kg-PG    1  10.  -16.00  2.
+J3-NG-Kg-PT    1  10.  -16.00  2.
+J3-NG-Kg-Pa    1  10.  -16.00  2.
+J3-NG-Kg-Pc    1  10.  -16.00  2.
+J3-NG-Kg-Pg    1  10.  -16.00  2.
+J3-NG-Kg-Pt    1  10.  -16.00  2.
+J7-NG-Kg-PA    1  10.  -100.00  2.
+J7-NG-Kg-PC    1  10.  -100.00  2.
+J7-NG-Kg-PG    1  10.  -100.00  2.
+J7-NG-Kg-PT    1  10.  -100.00  2.
+J7-NG-Kg-Pa    1  10.  -100.00  2.
+J7-NG-Kg-Pc    1  10.  -100.00  2.
+J7-NG-Kg-Pg    1  10.  -100.00  2.
+J7-NG-Kg-Pt    1  10.  -100.00  2.
+S2-NC-Kc-PA    1  10.  -16.00  2.
+S2-NC-Kc-PC    1  10.  -16.00  2.
+S2-NC-Kc-PG    1  10.  -16.00  2.
+S2-NC-Kc-PT    1  10.  -16.00  2.
+S2-NC-Kc-Pa    1  10.  -16.00  2.
+S2-NC-Kc-Pc    1  10.  -16.00  2.
+S2-NC-Kc-Pg    1  10.  -16.00  2.
+S2-NC-Kc-Pt    1  10.  -16.00  2.
+S5-NC-Kc-PA    1  10.  -100.00  2.
+S5-NC-Kc-PC    1  10.  -100.00  2.
+S5-NC-Kc-PG    1  10.  -100.00  2.
+S5-NC-Kc-PT    1  10.  -100.00  2.
+S5-NC-Kc-Pa    1  10.  -100.00  2.
+S5-NC-Kc-Pc    1  10.  -100.00  2.
+S5-NC-Kc-Pg    1  10.  -100.00  2.
+S5-NC-Kc-Pt    1  10.  -100.00  2.
+D3-NA-Ka-PA    1  10.  -16.00  2.
+D3-NA-Ka-PC    1  10.  -16.00  2.
+D3-NA-Ka-PG    1  10.  -16.00  2.
+D3-NA-Ka-PT    1  10.  -16.00  2.
+D3-NA-Ka-Pa    1  10.  -16.00  2.
+D3-NA-Ka-Pc    1  10.  -16.00  2.
+D3-NA-Ka-Pg    1  10.  -16.00  2.
+D3-NA-Ka-Pt    1  10.  -16.00  2.
+D7-NA-Ka-PA    1  10.  -100.00  2.
+D7-NA-Ka-PC    1  10.  -100.00  2.
+D7-NA-Ka-PG    1  10.  -100.00  2.
+D7-NA-Ka-PT    1  10.  -100.00  2.
+D7-NA-Ka-Pa    1  10.  -100.00  2.
+D7-NA-Ka-Pc    1  10.  -100.00  2.
+D7-NA-Ka-Pg    1  10.  -100.00  2.
+D7-NA-Ka-Pt    1  10.  -100.00  2.
+M2-NT-Kt-PA    1  10.  -16.00  2.
+M2-NT-Kt-PC    1  10.  -16.00  2.
+M2-NT-Kt-PG    1  10.  -16.00  2.
+M2-NT-Kt-PT    1  10.  -16.00  2.
+M2-NT-Kt-Pa    1  10.  -16.00  2.
+M2-NT-Kt-Pc    1  10.  -16.00  2.
+M2-NT-Kt-Pg    1  10.  -16.00  2.
+M2-NT-Kt-Pt    1  10.  -16.00  2.
+M7-NT-Kt-PA    1  10.  -100.00  2.
+M7-NT-Kt-PC    1  10.  -100.00  2.
+M7-NT-Kt-PG    1  10.  -100.00  2.
+M7-NT-Kt-PT    1  10.  -100.00  2.
+M7-NT-Kt-Pa    1  10.  -100.00  2.
+M7-NT-Kt-Pc    1  10.  -100.00  2.
+M7-NT-Kt-Pg    1  10.  -100.00  2.
+M7-NT-Kt-Pt    1  10.  -100.00  2.
+
+IMPROPER
+
+NONBON
+

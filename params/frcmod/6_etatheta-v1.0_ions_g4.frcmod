@@ -1,0 +1,36 @@
+KW4/NW4: G4 channel cations (copies of SIRAH's KW/NaW + LJEDIT with the channel values), 2026-11-15
+MASS
+KW4  50.                                  ; = SIRAH's KW (hydrated K+)
+NW4  50.                                  ; = SIRAH's NaW (hydrated Na+)
+
+BOND
+
+ANGL
+
+DIHE
+
+IMPROPER
+
+NONB
+  KW4       3.61994  0.131453             ; = KW: towards WT4 water, ions, phosphates and everything else it is SIRAH's KW
+  NW4       3.25514  0.131453             ; = NaW
+
+LJEDIT
+  KW4    J6      1.27000  0.131453  1.53000  0.70000   ; K+..O6(G)  Rmin 2.80 (channel; = KW line of LJoff_g4)
+  KW4    J1      1.74600  0.131453  1.70000  0.35000   ; K+..N1(G)  Rmin 3.45 = bare K+ (Li/Merz 12-6-4 OPC, Rmin/2 1.746) + N1
+  KW4    M2      1.27000  0.131453  1.53000  0.50000   ; K+..O2(T)  Rmin 2.80 (= K+..O6(G); was 3.28, tip sites of 1jpq)
+  KW4    M3      1.74600  0.131453  1.70000  0.25000   ; K+..N3(T)  Rmin 3.45
+  KW4    KW4     1.74600  0.131453  1.74600  0.131453  ; K+..K+     Rmin 3.49 (neighbouring channel sites 3.3-3.5 Å apart)
+  NW4    J6      0.97000  0.131453  1.53000  0.70000   ; Na+..O6(G) Rmin 2.50 (Na+..O6 2.3 Å in the tetrad plane, 2.7 Å between tetrads; = NaW line of LJoff_g4)
+  NW4    J1      1.45000  0.131453  1.70000  0.35000   ; Na+..N1(G) Rmin 3.15 = bare Na+ (Li/Merz 12-6-4 OPC, Rmin/2 1.450) + N1
+  NW4    M2      1.45000  0.131453  1.53000  0.50000   ; Na+..O2(T) Rmin 2.98
+  NW4    M3      1.45000  0.131453  1.70000  0.25000   ; Na+..N3(T) Rmin 3.15
+  NW4    NW4     1.45000  0.131453  1.45000  0.131453  ; Na+..Na+   Rmin 2.90
+  KW4    NW4     1.74600  0.131453  1.45000  0.131453  ; K+..Na+    Rmin 3.20 (mixed channel)
+  KW4    X6      8.97970  0.02390  0.0     0.02390     ; = SIRAH's KW-X6 (protein)
+  KW4    T2      8.97970  0.02390  0.0     0.02390     ; = SIRAH's KW-T2 (protein)
+  KW4    OW      5.63132  0.14290  0.0     0.14290     ; = SIRAH's KW-OW (TIP3P)
+  NW4    X6      8.97970  0.02390  0.0     0.02390     ; = SIRAH's NaW-X6
+  NW4    T2      8.97970  0.02390  0.0     0.02390     ; = SIRAH's NaW-T2
+  NW4    OW      5.31760  0.14294  0.0     0.14294     ; = SIRAH's NaW-OW
+

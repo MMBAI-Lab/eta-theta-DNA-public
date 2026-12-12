@@ -1,0 +1,3613 @@
+{
+  "CL": {
+    "nomap": true
+  },
+  "CaX": {
+    "instructions": [
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "CaX"
+      }
+    ],
+    "output_resname": "CA",
+    "print": [
+      "CA"
+    ]
+  },
+  "ClW": {
+    "nomap": true
+  },
+  "KW": {
+    "nomap": true
+  },
+  "MgX": {
+    "instructions": [
+      {
+        "atom": "MG",
+        "op": "copy",
+        "source": "MgX"
+      }
+    ],
+    "output_resname": "MG",
+    "print": [
+      "MG"
+    ]
+  },
+  "NA": {
+    "nomap": true
+  },
+  "NaW": {
+    "nomap": true
+  },
+  "SOL": {
+    "nomap": true
+  },
+  "WAT": {
+    "nomap": true
+  },
+  "WLS": {
+    "nomap": true
+  },
+  "WT4": {
+    "nomap": true
+  },
+  "ZnX": {
+    "instructions": [
+      {
+        "atom": "ZN",
+        "op": "copy",
+        "source": "ZnX"
+      }
+    ],
+    "output_resname": "ZN",
+    "print": [
+      "ZN"
+    ]
+  },
+  "aA": {
+    "alias_of": "sA"
+  },
+  "aC": {
+    "alias_of": "sC"
+  },
+  "aCp": {
+    "alias_of": "sCp"
+  },
+  "aD": {
+    "alias_of": "sD"
+  },
+  "aDh": {
+    "alias_of": "sDh"
+  },
+  "aE": {
+    "alias_of": "sE"
+  },
+  "aEh": {
+    "alias_of": "sEh"
+  },
+  "aF": {
+    "alias_of": "sF"
+  },
+  "aG": {
+    "alias_of": "sG"
+  },
+  "aHd": {
+    "alias_of": "sHd"
+  },
+  "aHe": {
+    "alias_of": "sHe"
+  },
+  "aI": {
+    "alias_of": "sI"
+  },
+  "aK": {
+    "alias_of": "sK"
+  },
+  "aKa": {
+    "alias_of": "sKa"
+  },
+  "aKm": {
+    "alias_of": "sKm"
+  },
+  "aL": {
+    "alias_of": "sL"
+  },
+  "aM": {
+    "alias_of": "sM"
+  },
+  "aN": {
+    "alias_of": "sN"
+  },
+  "aP": {
+    "alias_of": "sP"
+  },
+  "aQ": {
+    "alias_of": "sQ"
+  },
+  "aR": {
+    "alias_of": "sR"
+  },
+  "aS": {
+    "alias_of": "sS"
+  },
+  "aSp": {
+    "alias_of": "sSp"
+  },
+  "aT": {
+    "alias_of": "sT"
+  },
+  "aTp": {
+    "alias_of": "sTp"
+  },
+  "aV": {
+    "alias_of": "sV"
+  },
+  "aW": {
+    "alias_of": "sW"
+  },
+  "aX": {
+    "alias_of": "sX"
+  },
+  "aY": {
+    "alias_of": "sY"
+  },
+  "aYp": {
+    "alias_of": "sYp"
+  },
+  "aZ": {
+    "alias_of": "sZ"
+  },
+  "cA": {
+    "alias_of": "sA"
+  },
+  "cC": {
+    "alias_of": "sC"
+  },
+  "cCp": {
+    "alias_of": "sCp"
+  },
+  "cD": {
+    "alias_of": "sD"
+  },
+  "cDh": {
+    "alias_of": "sDh"
+  },
+  "cE": {
+    "alias_of": "sE"
+  },
+  "cEh": {
+    "alias_of": "sEh"
+  },
+  "cF": {
+    "alias_of": "sF"
+  },
+  "cG": {
+    "alias_of": "sG"
+  },
+  "cHd": {
+    "alias_of": "sHd"
+  },
+  "cHe": {
+    "alias_of": "sHe"
+  },
+  "cI": {
+    "alias_of": "sI"
+  },
+  "cK": {
+    "alias_of": "sK"
+  },
+  "cKa": {
+    "alias_of": "sKa"
+  },
+  "cKm": {
+    "alias_of": "sKm"
+  },
+  "cL": {
+    "alias_of": "sL"
+  },
+  "cM": {
+    "alias_of": "sM"
+  },
+  "cN": {
+    "alias_of": "sN"
+  },
+  "cP": {
+    "alias_of": "sP"
+  },
+  "cQ": {
+    "alias_of": "sQ"
+  },
+  "cR": {
+    "alias_of": "sR"
+  },
+  "cS": {
+    "alias_of": "sS"
+  },
+  "cSp": {
+    "alias_of": "sSp"
+  },
+  "cT": {
+    "alias_of": "sT"
+  },
+  "cTp": {
+    "alias_of": "sTp"
+  },
+  "cV": {
+    "alias_of": "sV"
+  },
+  "cW": {
+    "alias_of": "sW"
+  },
+  "cX": {
+    "alias_of": "sX"
+  },
+  "cY": {
+    "alias_of": "sY"
+  },
+  "cYp": {
+    "alias_of": "sYp"
+  },
+  "cZ": {
+    "alias_of": "sZ"
+  },
+  "mA": {
+    "alias_of": "sA"
+  },
+  "mC": {
+    "alias_of": "sC"
+  },
+  "mCp": {
+    "alias_of": "sCp"
+  },
+  "mD": {
+    "alias_of": "sD"
+  },
+  "mDh": {
+    "alias_of": "sDh"
+  },
+  "mE": {
+    "alias_of": "sE"
+  },
+  "mEh": {
+    "alias_of": "sEh"
+  },
+  "mF": {
+    "alias_of": "sF"
+  },
+  "mG": {
+    "alias_of": "sG"
+  },
+  "mHd": {
+    "alias_of": "sHd"
+  },
+  "mHe": {
+    "alias_of": "sHe"
+  },
+  "mI": {
+    "alias_of": "sI"
+  },
+  "mK": {
+    "alias_of": "sK"
+  },
+  "mKa": {
+    "alias_of": "sKa"
+  },
+  "mKm": {
+    "alias_of": "sKm"
+  },
+  "mL": {
+    "alias_of": "sL"
+  },
+  "mM": {
+    "alias_of": "sM"
+  },
+  "mN": {
+    "alias_of": "sN"
+  },
+  "mP": {
+    "alias_of": "sP"
+  },
+  "mQ": {
+    "alias_of": "sQ"
+  },
+  "mR": {
+    "alias_of": "sR"
+  },
+  "mS": {
+    "alias_of": "sS"
+  },
+  "mSp": {
+    "alias_of": "sSp"
+  },
+  "mT": {
+    "alias_of": "sT"
+  },
+  "mTp": {
+    "alias_of": "sTp"
+  },
+  "mV": {
+    "alias_of": "sV"
+  },
+  "mW": {
+    "alias_of": "sW"
+  },
+  "mX": {
+    "alias_of": "sX"
+  },
+  "mY": {
+    "alias_of": "sY"
+  },
+  "mYp": {
+    "alias_of": "sYp"
+  },
+  "mZ": {
+    "alias_of": "sZ"
+  },
+  "nA": {
+    "alias_of": "sA"
+  },
+  "nC": {
+    "alias_of": "sC"
+  },
+  "nCp": {
+    "alias_of": "sCp"
+  },
+  "nD": {
+    "alias_of": "sD"
+  },
+  "nDh": {
+    "alias_of": "sDh"
+  },
+  "nE": {
+    "alias_of": "sE"
+  },
+  "nEh": {
+    "alias_of": "sEh"
+  },
+  "nF": {
+    "alias_of": "sF"
+  },
+  "nG": {
+    "alias_of": "sG"
+  },
+  "nHd": {
+    "alias_of": "sHd"
+  },
+  "nHe": {
+    "alias_of": "sHe"
+  },
+  "nI": {
+    "alias_of": "sI"
+  },
+  "nK": {
+    "alias_of": "sK"
+  },
+  "nKa": {
+    "alias_of": "sKa"
+  },
+  "nKm": {
+    "alias_of": "sKm"
+  },
+  "nL": {
+    "alias_of": "sL"
+  },
+  "nM": {
+    "alias_of": "sM"
+  },
+  "nN": {
+    "alias_of": "sN"
+  },
+  "nP": {
+    "alias_of": "sP"
+  },
+  "nQ": {
+    "alias_of": "sQ"
+  },
+  "nR": {
+    "alias_of": "sR"
+  },
+  "nS": {
+    "alias_of": "sS"
+  },
+  "nSp": {
+    "alias_of": "sSp"
+  },
+  "nT": {
+    "alias_of": "sT"
+  },
+  "nTp": {
+    "alias_of": "sTp"
+  },
+  "nV": {
+    "alias_of": "sV"
+  },
+  "nW": {
+    "alias_of": "sW"
+  },
+  "nX": {
+    "alias_of": "sX"
+  },
+  "nY": {
+    "alias_of": "sY"
+  },
+  "nYp": {
+    "alias_of": "sYp"
+  },
+  "nZ": {
+    "alias_of": "sZ"
+  },
+  "sA": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "ALA",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB"
+    ]
+  },
+  "sC": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "SG",
+        "op": "copy",
+        "source": "BSG"
+      },
+      {
+        "atom": "HG",
+        "op": "copy",
+        "source": "BPG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "CYS",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "SG",
+      "HG"
+    ]
+  },
+  "sCp": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "SG",
+        "op": "copy",
+        "source": "BSG"
+      },
+      {
+        "atom": "HG",
+        "op": "copy",
+        "source": "BE1"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "CYS",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "SG",
+      "HG"
+    ]
+  },
+  "sD": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "OD1",
+        "op": "copy",
+        "source": "BOE1"
+      },
+      {
+        "atom": "OD2",
+        "op": "copy",
+        "source": "BOE2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "ASP",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "OD1",
+      "OD2"
+    ]
+  },
+  "sDh": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "OD1",
+        "op": "copy",
+        "source": "BOE1"
+      },
+      {
+        "atom": "OD2",
+        "op": "copy",
+        "source": "BOE2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "ASH",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "OD1",
+      "OD2"
+    ]
+  },
+  "sE": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CD",
+        "op": "copy",
+        "source": "BCD"
+      },
+      {
+        "atom": "OE1",
+        "op": "copy",
+        "source": "BOE1"
+      },
+      {
+        "atom": "OE2",
+        "op": "copy",
+        "source": "BOE2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG",
+        "op": "place",
+        "phi": 30.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "CD"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "GLU",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "OE1",
+      "OE2"
+    ]
+  },
+  "sEh": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CD",
+        "op": "copy",
+        "source": "BCD"
+      },
+      {
+        "atom": "OE1",
+        "op": "copy",
+        "source": "BOE1"
+      },
+      {
+        "atom": "OE2",
+        "op": "copy",
+        "source": "BOE2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG",
+        "op": "place",
+        "phi": 30.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "CD"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "GLH",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "OE1",
+      "OE2"
+    ]
+  },
+  "sF": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CE1",
+        "op": "copy",
+        "source": "BCE1"
+      },
+      {
+        "atom": "CE2",
+        "op": "copy",
+        "source": "BCE2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD1",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "CE2",
+          "CE1"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "CE1",
+          "CE2"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "CZ",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CE1",
+          "CG",
+          "CE2"
+        ],
+        "theta": 90.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "PHE",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD1",
+      "CD2",
+      "CE1",
+      "CE2",
+      "CZ"
+    ]
+  },
+  "sG": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "GLY",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O"
+    ]
+  },
+  "sHd": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "ND1",
+        "op": "copy",
+        "source": "BND"
+      },
+      {
+        "atom": "NE2",
+        "op": "copy",
+        "source": "BNE"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "ND1",
+          "NE2"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CE1",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "ND1",
+          "CG",
+          "NE2"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "HID",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD2",
+      "CE1",
+      "ND1",
+      "NE2"
+    ]
+  },
+  "sHe": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "ND1",
+        "op": "copy",
+        "source": "BND"
+      },
+      {
+        "atom": "NE2",
+        "op": "copy",
+        "source": "BNE"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "ND1",
+          "NE2"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CE1",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "ND1",
+          "CG",
+          "NE2"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "HIE",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD2",
+      "CE1",
+      "ND1",
+      "NE2"
+    ]
+  },
+  "sHp": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "ND1",
+        "op": "copy",
+        "source": "BND"
+      },
+      {
+        "atom": "NE2",
+        "op": "copy",
+        "source": "BNE"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "ND1",
+          "NE2"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CE1",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "ND1",
+          "CG",
+          "NE2"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "HIP",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD2",
+      "CE1",
+      "ND1",
+      "NE2"
+    ]
+  },
+  "sI": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG1",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG2",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "CG1"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD1",
+        "op": "place",
+        "phi": -70.0,
+        "r": 1.5,
+        "refs": [
+          "CG1",
+          "CB",
+          "CG2"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "ILE",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG1",
+      "CG2",
+      "CD1"
+    ]
+  },
+  "sK": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CE",
+        "op": "copy",
+        "source": "BCE"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "CE",
+          "CB"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "NZ",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.5,
+        "refs": [
+          "CE",
+          "CD",
+          "CG"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "LYS",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "CE",
+      "NZ"
+    ]
+  },
+  "sKa": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CE",
+        "op": "copy",
+        "source": "GNac"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "CE",
+          "CB"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "NZ",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.5,
+        "refs": [
+          "CE",
+          "CD",
+          "CG"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "LYS",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "CE",
+      "NZ"
+    ]
+  },
+  "sKm": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CE",
+        "op": "copy",
+        "source": "BCE"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "CE",
+          "CB"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "NZ",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.5,
+        "refs": [
+          "CE",
+          "CD",
+          "CG"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "LYS",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "CE",
+      "NZ"
+    ]
+  },
+  "sL": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD1",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "CB",
+          "CA"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 120.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "CB",
+          "CD1"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "LEU",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD1",
+      "CD2"
+    ]
+  },
+  "sM": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "SD",
+        "op": "copy",
+        "source": "BSD"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG",
+        "op": "place",
+        "phi": -130.0,
+        "r": 1.8,
+        "refs": [
+          "SD",
+          "CB",
+          "CA"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CE",
+        "op": "place",
+        "phi": 60.0,
+        "r": 1.8,
+        "refs": [
+          "SD",
+          "CG",
+          "CB"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "MET",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "SD",
+      "CE"
+    ]
+  },
+  "sN": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "OD1",
+        "op": "copy",
+        "source": "BOD"
+      },
+      {
+        "atom": "ND2",
+        "op": "copy",
+        "source": "BND"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "ASN",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "OD1",
+      "ND2"
+    ]
+  },
+  "sNg": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "OD1",
+        "op": "copy",
+        "source": "BOD"
+      },
+      {
+        "atom": "ND2",
+        "op": "copy",
+        "source": "BND"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "NLN",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "OD1",
+      "ND2"
+    ]
+  },
+  "sP": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD",
+        "op": "place",
+        "phi": 172.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "N",
+          "CA"
+        ],
+        "theta": 38.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "PRO",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD"
+    ]
+  },
+  "sQ": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CD",
+        "op": "copy",
+        "source": "BCD"
+      },
+      {
+        "atom": "OE1",
+        "op": "copy",
+        "source": "BOD"
+      },
+      {
+        "atom": "NE2",
+        "op": "copy",
+        "source": "BND"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG",
+        "op": "place",
+        "phi": 30.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "CD"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "GLN",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "OE1",
+      "NE2"
+    ]
+  },
+  "sR": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CZ",
+        "op": "copy",
+        "source": "BCZ"
+      },
+      {
+        "atom": "NH1",
+        "op": "copy",
+        "source": "BNN1"
+      },
+      {
+        "atom": "NH2",
+        "op": "copy",
+        "source": "BNN2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD",
+        "op": "place",
+        "phi": 10.0,
+        "r": 1.5,
+        "refs": [
+          "CG",
+          "CB",
+          "CZ"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "NE",
+        "op": "place",
+        "phi": 10.0,
+        "r": 1.5,
+        "refs": [
+          "CD",
+          "CG",
+          "CZ"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "ARG",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD",
+      "NE",
+      "CZ",
+      "NH1",
+      "NH2"
+    ]
+  },
+  "sS": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "OG",
+        "op": "copy",
+        "source": "BOG"
+      },
+      {
+        "atom": "HG",
+        "op": "copy",
+        "source": "BPG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "SER",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "OG",
+      "HG"
+    ]
+  },
+  "sSp": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CB",
+        "op": "copy",
+        "source": "BCB"
+      },
+      {
+        "atom": "P",
+        "op": "copy",
+        "source": "PX"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "OG",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "P"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O1P",
+        "op": "place",
+        "phi": 60.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "OG",
+          "CB"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O2P",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "O1P",
+          "OG"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O3P",
+        "op": "place",
+        "phi": 120.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "O2P",
+          "O1P"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "SEP",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "OG",
+      "P",
+      "O1P",
+      "O2P",
+      "O3P"
+    ]
+  },
+  "sT": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "OG1",
+        "op": "copy",
+        "source": "BOG"
+      },
+      {
+        "atom": "HG1",
+        "op": "copy",
+        "source": "BPG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG2",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "OG1"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "THR",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "OG1",
+      "CG2",
+      "HG1"
+    ]
+  },
+  "sTp": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CB",
+        "op": "copy",
+        "source": "BCB"
+      },
+      {
+        "atom": "P",
+        "op": "copy",
+        "source": "PX"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "OG1",
+        "op": "place",
+        "phi": -30.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "P"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG2",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "OG1"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O1P",
+        "op": "place",
+        "phi": 60.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "OG1",
+          "CB"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O2P",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "O1P",
+          "OG1"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O3P",
+        "op": "place",
+        "phi": 120.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "O2P",
+          "O1P"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "TPO",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "OG1",
+      "P",
+      "O1P",
+      "O2P",
+      "O3P"
+    ]
+  },
+  "sV": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "CB",
+        "op": "copy",
+        "source": "BCB"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "CB"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG1",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "N"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CG2",
+        "op": "place",
+        "phi": 120.0,
+        "r": 1.5,
+        "refs": [
+          "CB",
+          "CA",
+          "CG1"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "output_resname": "VAL",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG1",
+      "CG2"
+    ]
+  },
+  "sW": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "NE1",
+        "op": "copy",
+        "source": "BNE"
+      },
+      {
+        "atom": "CZ2",
+        "op": "copy",
+        "source": "BCZ"
+      },
+      {
+        "atom": "CE3",
+        "op": "copy",
+        "source": "BCE"
+      },
+      {
+        "atom": "HE1",
+        "op": "copy",
+        "source": "BPE"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD1",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "NE1",
+          "CZ2"
+        ],
+        "theta": 35.6
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "NE1",
+          "CZ2"
+        ],
+        "theta": 70.0
+      },
+      {
+        "atom": "CE2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "NE1",
+          "CG",
+          "CE3"
+        ],
+        "theta": 70.0
+      },
+      {
+        "atom": "CZ3",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.4,
+        "refs": [
+          "CE3",
+          "CZ2",
+          "NE1"
+        ],
+        "theta": 60.0
+      },
+      {
+        "atom": "CH2",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.4,
+        "refs": [
+          "CZ2",
+          "CE3",
+          "CG"
+        ],
+        "theta": 60.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "TRP",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD1",
+      "CD2",
+      "NE1",
+      "CE2",
+      "CE3",
+      "CZ2",
+      "CZ3",
+      "CH2",
+      "HE1"
+    ]
+  },
+  "sX": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "SG",
+        "op": "copy",
+        "source": "BSG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "CYX",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "SG"
+    ]
+  },
+  "sY": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CE1",
+        "op": "copy",
+        "source": "BCE1"
+      },
+      {
+        "atom": "CE2",
+        "op": "copy",
+        "source": "BCE2"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD1",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "CE2",
+          "CE1"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "CE1",
+          "CE2"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "CZ",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CE1",
+          "CG",
+          "CE2"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "OH",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.4,
+        "refs": [
+          "CZ",
+          "CE1",
+          "CE2"
+        ],
+        "theta": 120.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "TYR",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD1",
+      "CD2",
+      "CE1",
+      "CE2",
+      "CZ",
+      "OH"
+    ]
+  },
+  "sYp": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "CG",
+        "op": "copy",
+        "source": "BCG"
+      },
+      {
+        "atom": "CE1",
+        "op": "copy",
+        "source": "BCE1"
+      },
+      {
+        "atom": "CE2",
+        "op": "copy",
+        "source": "BCE2"
+      },
+      {
+        "atom": "P",
+        "op": "copy",
+        "source": "PX"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "CD1",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "CE2",
+          "CE1"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "CD2",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CG",
+          "CE1",
+          "CE2"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "CZ",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.4,
+        "refs": [
+          "CE1",
+          "CG",
+          "CE2"
+        ],
+        "theta": 90.0
+      },
+      {
+        "atom": "OH",
+        "op": "place",
+        "phi": 180.0,
+        "r": 1.4,
+        "refs": [
+          "CZ",
+          "CE1",
+          "CE2"
+        ],
+        "theta": 120.0
+      },
+      {
+        "atom": "O1P",
+        "op": "place",
+        "phi": 60.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "OH",
+          "CZ"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O2P",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "O1P",
+          "OH"
+        ],
+        "theta": 109.0
+      },
+      {
+        "atom": "O3P",
+        "op": "place",
+        "phi": 120.0,
+        "r": 1.5,
+        "refs": [
+          "P",
+          "O2P",
+          "O1P"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "PTR",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "CG",
+      "CD1",
+      "CD2",
+      "CE1",
+      "CE2",
+      "CZ",
+      "OH",
+      "P",
+      "O1P",
+      "O2P",
+      "O3P"
+    ]
+  },
+  "sZ": {
+    "instructions": [
+      {
+        "atom": "N",
+        "op": "copy",
+        "source": "GN"
+      },
+      {
+        "atom": "CA",
+        "op": "copy",
+        "source": "GC"
+      },
+      {
+        "atom": "O",
+        "op": "copy",
+        "source": "GO"
+      },
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN/+"
+      },
+      {
+        "atom": "SG",
+        "op": "copy",
+        "source": "BSG"
+      },
+      {
+        "atom": "C",
+        "op": "place",
+        "phi": 0.0,
+        "r": 1.24,
+        "refs": [
+          "O",
+          "CA",
+          "N+"
+        ],
+        "theta": 32.0
+      },
+      {
+        "atom": "CB",
+        "op": "place",
+        "phi": -120.0,
+        "r": 1.5,
+        "refs": [
+          "CA",
+          "N",
+          "C"
+        ],
+        "theta": 109.0
+      }
+    ],
+    "last_override": [
+      {
+        "atom": "N+",
+        "op": "copy",
+        "source": "GN"
+      }
+    ],
+    "output_resname": "CYM",
+    "print": [
+      "N",
+      "CA",
+      "C",
+      "O",
+      "CB",
+      "SG"
+    ]
+  }
+}

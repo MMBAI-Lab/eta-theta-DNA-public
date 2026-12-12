@@ -1,0 +1,307 @@
+!!index array str
+ "DG1"
+ "DC1"
+ "DA1"
+ "DT1"
+!entry.DG1.unit.atoms table  str name  str type  int typex  int resx  int flags  int seq  int elmnt  dbl chg
+ "PG"  "Pg" 0 1 131075 1 -1 -1.000000
+ "C4G" "Kg" 0 1 131075 2 -1  0.000000
+ "N9G" "NG" 0 1 131075 3 -1  0.000000
+ "N7G" "J7" 0 1 131075 4 -1 -0.200000
+ "O6G" "J6" 0 1 131075 5 -1 -0.200000
+ "N1G" "J1" 0 1 131075 6 -1  0.30000
+ "N2G" "J2" 0 1 131075 7 -1  0.30000
+ "N3G" "J3" 0 1 131075 8 -1 -0.200000
+!entry.DG1.unit.atomspertinfo table  str pname  str ptype  int ptypex  int pelmnt  dbl pchg
+ "PG"  "Pg" 0 -1 0.0
+ "C4G" "Kg" 0 -1 0.0
+ "N9G" "NG" 0 -1 0.0
+ "N7G" "J7" 0 -1 0.0
+ "O6G" "J6" 0 -1 0.0
+ "N1G" "J1" 0 -1 0.0
+ "N2G" "J2" 0 -1 0.0
+ "N3G" "J3" 0 -1 0.0
+!entry.DG1.unit.boundbox array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DG1.unit.childsequence single int
+ 2
+!entry.DG1.unit.connect array int
+ 1
+ 2
+!entry.DG1.unit.connectivity table  int atom1x  int atom2x  int flags
+ 1 2 1
+ 2 3 1
+ 3 8 1
+ 3 4 1
+ 4 5 1
+ 5 6 1
+ 6 7 1
+ 7 8 1
+!entry.DG1.unit.hierarchy table  str abovetype  int abovex  str belowtype  int belowx
+ "U" 0 "R" 1
+ "R" 1 "A" 1
+ "R" 1 "A" 2
+ "R" 1 "A" 3
+ "R" 1 "A" 4
+ "R" 1 "A" 5
+ "R" 1 "A" 6
+ "R" 1 "A" 7
+ "R" 1 "A" 8
+!entry.DG1.unit.name single str
+ "DG1"
+!entry.DG1.unit.positions table  dbl x  dbl y  dbl z
+ 2.314489  1.776673 -0.478436
+ 3.008252  2.847921  3.243186
+ 4.499533 -0.267934  3.326576
+ 4.278741 -2.081203  2.002035
+ 4.578059 -4.865457  3.315956
+ 4.925924 -3.709096  5.246587
+ 5.299265 -2.702442  7.288571
+ 4.927829 -1.332945  5.452892
+!entry.DG1.unit.residueconnect table  int c1x  int c2x  int c3x  int c4x  int c5x  int c6x
+ 1 2 0 0 0 0
+!entry.DG1.unit.residues table  str name  int seq  int childseq  int startatomx  str restype  int imagingx
+ "DG1" 1 9 1 "n" 0
+!entry.DG1.unit.residuesPdbSequenceNumber array int
+ 0
+!entry.DG1.unit.solventcap array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DG1.unit.velocities table  dbl x  dbl y  dbl z
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+!entry.DC1.unit.atoms table  str name  str type  int typex  int resx  int flags  int seq  int elmnt  dbl chg
+ "PC"  "Pc" 0 1 131075 1 -1 -1.000000
+ "C4C" "Kc" 0 1 131075 2 -1  0.000000
+ "N1C" "NC" 0 1 131075 3 -1  0.000000
+ "C5C" "S5" 0 1 131075 4 -1  0.000000
+ "N4C" "S4" 0 1 131075 5 -1  0.400000
+ "N3C" "S3" 0 1 131075 6 -1 -0.200000
+ "O2C" "S2" 0 1 131075 7 -1 -0.200000
+!entry.DC1.unit.atomspertinfo table  str pname  str ptype  int ptypex  int pelmnt  dbl pchg
+ "PC"  "Pc" 0 -1 0.0
+ "C4C" "Kc" 0 -1 0.0
+ "N1C" "NC" 0 -1 0.0
+ "C5C" "S5" 0 -1 0.0
+ "N4C" "S4" 0 -1 0.0
+ "N3C" "S3" 0 -1 0.0
+ "O2C" "S2" 0 -1 0.0
+!entry.DC1.unit.boundbox array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DC1.unit.childsequence single int
+ 2
+!entry.DC1.unit.connect array int
+ 1
+ 2
+!entry.DC1.unit.connectivity table  int atom1x  int atom2x  int flags
+ 1 2 1
+ 2 3 1
+ 3 7 1
+ 3 4 1
+ 4 5 1
+ 5 6 1
+ 6 7 1
+!entry.DC1.unit.hierarchy table  str abovetype  int abovex  str belowtype  int belowx
+ "U" 0 "R" 1
+ "R" 1 "A" 1
+ "R" 1 "A" 2
+ "R" 1 "A" 3
+ "R" 1 "A" 4
+ "R" 1 "A" 5
+ "R" 1 "A" 6
+ "R" 1 "A" 7
+!entry.DC1.unit.name single str
+ "DC1"
+!entry.DC1.unit.positions table  dbl x  dbl y  dbl z
+ 2.314489  1.776673 -0.478436
+ 3.008252  2.847921  3.243186
+ 4.500572 -0.267961  3.326525
+ 4.205657 -1.878084  1.616273
+ 4.378897 -4.158915  2.285902
+ 4.652648 -2.564458  3.883801
+ 4.918963 -0.927584  5.447181
+!entry.DC1.unit.residueconnect table  int c1x  int c2x  int c3x  int c4x  int c5x  int c6x
+ 1 2 0 0 0 0
+!entry.DC1.unit.residues table  str name  int seq  int childseq  int startatomx  str restype  int imagingx
+ "DC1" 1 8 1 "n" 0
+!entry.DC1.unit.residuesPdbSequenceNumber array int
+ 0
+!entry.DC1.unit.solventcap array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DC1.unit.velocities table  dbl x  dbl y  dbl z
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+!entry.DA1.unit.atoms table  str name  str type  int typex  int resx  int flags  int seq  int elmnt  dbl chg
+ "PA"  "Pa" 0 1 131075 1 -1 -1.000000
+ "C4A" "Ka" 0 1 131075 2 -1  0.000000
+ "N9A" "NA" 0 1 131075 3 -1  0.000000
+ "N7A" "D7" 0 1 131075 4 -1 -0.200000
+ "N6A" "D6" 0 1 131075 5 -1  0.200000
+ "N1A" "D1" 0 1 131075 6 -1 -0.200000
+ "N3A" "D3" 0 1 131075 7 -1  0.200000
+!entry.DA1.unit.atomspertinfo table  str pname  str ptype  int ptypex  int pelmnt  dbl pchg
+ "PA"  "Pa" 0 -1 0.0
+ "C4A" "Ka" 0 -1 0.0
+ "N9A" "NA" 0 -1 0.0
+ "N7A" "D7" 0 -1 0.0
+ "N6A" "D6" 0 -1 0.0
+ "N1A" "D1" 0 -1 0.0
+ "N3A" "D3" 0 -1 0.0
+!entry.DA1.unit.boundbox array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DA1.unit.childsequence single int
+ 2
+!entry.DA1.unit.connect array int
+ 1
+ 2
+!entry.DA1.unit.connectivity table  int atom1x  int atom2x  int flags
+ 1 2 1
+ 2 3 1
+ 3 7 1
+ 3 4 1
+ 4 5 1
+ 5 6 1
+ 6 7 1
+!entry.DA1.unit.hierarchy table  str abovetype  int abovex  str belowtype  int belowx
+ "U" 0 "R" 1
+ "R" 1 "A" 1
+ "R" 1 "A" 2
+ "R" 1 "A" 3
+ "R" 1 "A" 4
+ "R" 1 "A" 5
+ "R" 1 "A" 6
+ "R" 1 "A" 7
+!entry.DA1.unit.name single str
+ "DA1"
+!entry.DA1.unit.positions table  dbl x  dbl y  dbl z
+ 2.314489  1.776673 -0.478436
+ 3.008252  2.847921  3.243186
+ 4.538887 -0.297039  3.315663
+ 4.452865 -2.140973  2.049081
+ 4.976786 -4.883494  3.345922
+ 5.265303 -3.689337  5.302150
+ 5.072691 -1.308506  5.455779
+!entry.DA1.unit.residueconnect table  int c1x  int c2x  int c3x  int c4x  int c5x  int c6x
+ 1 2 0 0 0 0
+!entry.DA1.unit.residues table  str name  int seq  int childseq  int startatomx  str restype  int imagingx
+ "DA1" 1 8 1 "n" 0
+!entry.DA1.unit.residuesPdbSequenceNumber array int
+ 0
+!entry.DA1.unit.solventcap array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DA1.unit.velocities table  dbl x  dbl y  dbl z
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+!entry.DT1.unit.atoms table  str name  str type  int typex  int resx  int flags  int seq  int elmnt  dbl chg
+ "PT"  "Pt" 0 1 131075 1 -1 -1.000000
+ "C4T" "Kt" 0 1 131075 2 -1  0.000000
+ "N1T" "NT" 0 1 131075 3 -1  0.000000
+ "C7T" "M7" 0 1 131075 4 -1  0.000000
+ "O4T" "M4" 0 1 131075 5 -1 -0.200000
+ "N3T" "M3" 0 1 131075 6 -1  0.400000
+ "O2T" "M2" 0 1 131075 7 -1 -0.200000
+!entry.DT1.unit.atomspertinfo table  str pname  str ptype  int ptypex  int pelmnt  dbl pchg
+ "PT"  "Pt" 0 -1 0.0
+ "C4T" "Kt" 0 -1 0.0
+ "N1T" "NT" 0 -1 0.0
+ "C7T" "M7" 0 -1 0.0
+ "O4T" "M4" 0 -1 0.0
+ "N3T" "M3" 0 -1 0.0
+ "O2T" "M2" 0 -1 0.0
+!entry.DT1.unit.boundbox array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DT1.unit.childsequence single int
+ 2
+!entry.DT1.unit.connect array int
+ 1
+ 2
+!entry.DT1.unit.connectivity table  int atom1x  int atom2x  int flags
+ 1 2 1
+ 2 3 1
+ 3 7 1
+ 3 4 1
+ 4 5 1
+ 5 6 1
+ 6 7 1
+!entry.DT1.unit.hierarchy table  str abovetype  int abovex  str belowtype  int belowx
+ "U" 0 "R" 1
+ "R" 1 "A" 1
+ "R" 1 "A" 2
+ "R" 1 "A" 3
+ "R" 1 "A" 4
+ "R" 1 "A" 5
+ "R" 1 "A" 6
+ "R" 1 "A" 7
+!entry.DT1.unit.name single str
+ "DT1"
+!entry.DT1.unit.positions table  dbl x  dbl y  dbl z
+ 2.314489  1.776673 -0.478436
+ 3.008252  2.847921  3.243186
+ 4.538757 -0.306565  3.312624
+ 4.118886 -2.368545  0.211713
+ 4.702951 -4.199184  2.336743
+ 4.852825 -2.538493  3.874277
+ 5.014668 -0.915001  5.455495
+!entry.DT1.unit.residueconnect table  int c1x  int c2x  int c3x  int c4x  int c5x  int c6x
+ 1 2 0 0 0 0
+!entry.DT1.unit.residues table  str name  int seq  int childseq  int startatomx  str restype  int imagingx
+ "DT1" 1 8 1 "n" 0
+!entry.DT1.unit.residuesPdbSequenceNumber array int
+ 0
+!entry.DT1.unit.solventcap array dbl
+ -1.000000
+ 0.0
+ 0.0
+ 0.0
+ 0.0
+!entry.DT1.unit.velocities table  dbl x  dbl y  dbl z
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
+ 0.0 0.0 0.0
