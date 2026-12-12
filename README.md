@@ -10,7 +10,7 @@
 
 > **Web app.** [ηθDNA model & tools](https://danslab.xyz/apps/etathetadna/) runs the mapping (AA → CG) and the backmapping (CG → AA) of these tools in the browser, for DNA. The steps that need AmberTools or SIRAH are handed over as small packages to run on your computer. AA = all-atom.
 
-**Contents:** [The model](#the-model) · [Command line](#command-line) · [Documentation](#documentation) · [Versions](#versions) · [How to cite](#how-to-cite) · [Third-party content](#third-party-content) · [References](#references) · [Authors and contact](#authors-and-contact)
+**Contents:** [The model](#the-model) · [Command line](#command-line) · [Documentation](#documentation) · [Versions](#versions) · [How to cite](#how-to-cite) · [License](#license) · [Third-party content](#third-party-content) · [References](#references) · [Authors and contact](#authors-and-contact)
 
 ## The model
 
@@ -344,6 +344,12 @@ A manuscript describing ηθDNA is in preparation. Until it is published, please
 - da Rosa, G.; Grille, L.; Dans, P. D. Ramachandran-like Conformational Space for DNA. *J. Chem. Inf. Model.* **2024**, 64 (21), 8339–8348. [doi:10.1021/acs.jcim.4c01294](https://doi.org/10.1021/acs.jcim.4c01294)
 
 ηθDNA runs with SIRAH's water, ions and proteins: please cite SIRAH as well ([References](#references)).
+
+## License
+
+Copyright © 2026 the ηθDNA authors ([Authors and contact](#authors-and-contact)).
+
+The ηθDNA parameters and tools are free software: you can redistribute them and/or modify them under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version ([LICENSE](LICENSE), SPDX `GPL-3.0-or-later`). They are distributed in the hope that they will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 ## Third-party content
 
