@@ -1,10 +1,15 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Discover a CG trajectory's chunk files, pick N evenly-spaced frames
 across the whole (potentially multi-chunk) run, and extract each selected
 frame as a standalone restart file.
 
 Chunk-naming convention (md.nc, md2.nc, ..., mdN.nc) mirrors the one
 used by the v17 and v18 production campaigns (and by run_md.sh)
-(see campaña_final/analyze_all.py's find_replica_trajs()), simplified to
+(as found by the campaign's analysis scripts), simplified to
 one replica directory at a time -- this tool backmaps one finished run,
 not a whole multi-replica campaign.
 """
@@ -16,8 +21,8 @@ import parmed as pmd
 
 def discover_traj_chunks(traj_dir, base="md"):
     """md.nc, md2.nc, ..., mdN.nc -- only the ones that actually exist, in
-    order. Stops at the first gap (same convention as
-    campaña_final/analyze_all.py's chunk discovery)."""
+    order. Stops at the first gap (same convention as the chunk
+    discovery of the campaign's analysis scripts)."""
     chunks = []
     first = os.path.join(traj_dir, f"{base}.nc")
     if not os.path.exists(first):
@@ -76,9 +81,9 @@ def extract_cg_frame(prmtop_path, chunk_path, local_idx, out_rst7, cpptraj_bin="
     """Extract ONE frame (1-based local_idx within chunk_path) as an
     AMBER restart file, autoimaged (avoids split-across-periodic-boundary
     artifacts that would corrupt the bond-connectivity-based chain
-    discovery in reconstruct.py). Mirrors campaña_final/
-    generate_overlays.py's build_reference/extract_frame
-    script-generation + subprocess.run pattern."""
+    discovery in reconstruct.py). Same pattern as the campaign's
+    overlay scripts: write a cpptraj input, then run it with
+    subprocess.run."""
     out_dir = os.path.dirname(os.path.abspath(out_rst7)) or "."
     os.makedirs(out_dir, exist_ok=True)
     script = [

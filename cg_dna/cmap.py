@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Inject the two per-base CMAP corrections of the v18 model into a CG-DNA prmtop.
 
   eta/theta: C4'(i-1)-P(i)-C4'(i)-P(i+1)-C4'(i+1), for every nucleotide with

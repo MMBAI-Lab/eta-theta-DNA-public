@@ -8,7 +8,7 @@
 
 **ηθDNA** is a coarse-grained (CG) DNA force field with near-atomic resolution and explicit electrostatics, compatible with the [SIRAH](https://www.sirahff.com/) force field and the [AMBER](https://ambermd.org/) engine (`pmemd.cuda`). This repository distributes the **ηθDNA 1.0** parameters and the tools to build, simulate and backmap ηθDNA systems.
 
-**Current release: 1.0.1** (model ηθDNA 1.0). See [Versions](#versions) and [How to cite](#how-to-cite).
+**Current release: 1.0.2** (model ηθDNA 1.0). See [Versions](#versions) and [How to cite](#how-to-cite).
 
 > **Web app.** [ηθDNA model & tools](https://danslab.xyz/apps/etathetadna/) runs the mapping (AA → CG) and the backmapping (CG → AA) of these tools in the browser, for DNA. The steps that need AmberTools or SIRAH are handed over as small packages to run on your computer. AA = all-atom.
 
@@ -122,7 +122,7 @@ The CG beads give the base atoms, C4′ and P of every nucleotide. The rest of t
 
 ## Command line
 
-The tools run from a terminal, with the steps that need AmberTools and SIRAH (the topology, the simulation, the hydrogens of a backmapped trajectory) and without the browser's limits. The web app runs the same mapping and backmapping code.
+The tools run from a terminal, with the steps that need AmberTools and SIRAH (the topology, the simulation, the hydrogens of a backmapped trajectory) and without the browser's limits. The web app runs the same mapping and backmapping code. The tools are written by Pablo D. Dans and Gabriela da Rosa and distributed under GPL-3.0-or-later ([License](#license)); every source file says so in its header.
 
 | Path | |
 |---|---|
@@ -149,7 +149,7 @@ The tools run from a terminal, with the steps that need AmberTools and SIRAH (th
 ```bash
 git clone https://github.com/MMBAI-Lab/eta-theta-DNA-public.git
 cd eta-theta-DNA-public
-git checkout v1.0.1                     # the release you use and cite
+git checkout v1.0.2                     # the release you use and cite
 python -m venv .venv && .venv/bin/pip install -r requirements.txt   # numpy, parmed, pdb2pqr
 export SIRAH_HOME=/path/to/sirah        # SIRAH (www.sirahff.com), not bundled
 # AmberTools on PATH: tleap and cpptraj to build and backmap, sander for the backmap minimization,
@@ -336,6 +336,7 @@ Each release is a git tag `vX.Y.Z` of this repository, archived on [Zenodo](http
 
 | Release | Model | Date | DOI | |
 |---|---|---|---|---|
+| 1.0.2 | ηθDNA 1.0 | 2026-12-13 | | authorship and license header in every source file; comments in English; parameters and tools identical to 1.0.1 |
 | 1.0.1 | ηθDNA 1.0 | 2026-12-12 | [10.5281/zenodo.25112701](https://doi.org/10.5281/zenodo.25112701) | A·T Hoogsteen pair on N7–N3; K⁺ (KW4) to thymine O2 at 2.80 Å; files renamed `etatheta-v1.0_<role>` |
 | 1.0.0 | ηθDNA 1.0 | 2026-11-20 | | first version, distributed through the web app; used in the benchmark simulations |
 

@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Build an AMBER-ready ηθDNA 1.0 + SIRAH-protein CG system from one
 all-atom PDB of a DNA-protein complex.
 

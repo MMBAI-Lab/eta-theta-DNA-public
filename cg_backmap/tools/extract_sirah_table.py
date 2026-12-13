@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Parts of this file are ported from SIRAH Tools' sirah_vmdtk.tcl (original version
+# by Matias Machado; Machado & Pantano, Bioinformatics 2016), GPL-2.0-or-later.
+
 """One-time, developer-run tool: extract SIRAH's own NeRF backmapping
 recipe table (protein + water/ion `nomap` entries only) from
 sirah_vmdtk.tcl and translate it into this repo's recipe JSON schema

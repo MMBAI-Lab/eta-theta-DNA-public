@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Post-tleap topology steps of the v18 model (steps 2-6 of cg_dna/model.py).
 
 Each function edits a ParmEd Structure in place. finalize() runs the whole

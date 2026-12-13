@@ -1,4 +1,4 @@
-ηθDNA 1.0 parameters (ηθDNA tools 1.0.1; v18 in the development history).
+ηθDNA 1.0 parameters (ηθDNA tools 1.0.2; v18 in the development history).
 
 Changes since the 1.0.0 release: the A-T Hoogsteen LJ pair is N7-N3 (D7-M3; it was D6-M7 and
 D7-M4), and the channel K+ (KW4) with thymine O2 has Rmin 2.80 A (was 3.28). The files were

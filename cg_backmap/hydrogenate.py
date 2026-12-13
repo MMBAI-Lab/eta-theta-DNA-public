@@ -1,3 +1,10 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Parts of this file are ported from SIRAH Tools' sirah_vmdtk.tcl (original version
+# by Matias Machado; Machado & Pantano, Bioinformatics 2016), GPL-2.0-or-later.
+
 """Per-frame hydrogen placement + vacuum minimization.
 
 Ported protocol, same defaults as SIRAH's own sirah_backmap

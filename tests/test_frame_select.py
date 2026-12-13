@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Frame-selection math, tested against synthetic chunk sizes (no real
 trajectory files needed)."""
 import pytest

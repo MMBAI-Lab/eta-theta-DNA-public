@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use the ηθDNA parameters or tools, please cite the release you used as below, and da Rosa, Grille & Dans (2024)."
 type: software
 title: "ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and tools)"
-version: "1.0.1"
-date-released: "2026-12-12"
+version: "1.0.2"
+date-released: "2026-12-13"
 authors:
   - given-names: Gabriela
     family-names: da Rosa

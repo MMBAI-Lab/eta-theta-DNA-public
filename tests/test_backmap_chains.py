@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Backmap chain discovery: DNA beads are found by name, so ions whose atom
 type starts with "K" (the G4 channel cation KW4, SIRAH's bulk KW) are not
 taken for nucleotides. The channel cations (KW4/NW4) are kept as K+/Na+;

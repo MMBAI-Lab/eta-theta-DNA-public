@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Per-frame CG -> all-atom heavy-atom reconstruction engine.
 
 Shared by both recipe tables (our own DNA table and the ported SIRAH

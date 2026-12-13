@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Recover an all-atom trajectory from a finished ηθDNA CG MD run (model
 1.0 or the v17 development model; DNA-only or DNA+protein/SIRAH) -- the
 reverse of build_dna.py / build_dna_protein.py.

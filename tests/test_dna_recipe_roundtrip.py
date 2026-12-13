@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Generalization test for params/backmap_dna.json: reconstruct residues
 from examples/1bna.pdb OTHER than the ones derive_dna_constants.py used
 for calibration, and compare against the real, original coordinates in

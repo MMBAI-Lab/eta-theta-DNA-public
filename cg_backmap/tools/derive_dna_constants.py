@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """One-time, developer-run tool: derive our own eta-theta-DNA backmapping
 recipe (params/backmap_dna.json) by measuring idealized internal
 coordinates from a real reference structure (examples/1bna.pdb, already

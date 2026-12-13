@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Shared build chain of build_dna.py and build_dna_protein.py (v18 model).
 
   CG PDB [+ G4 channel cations] -> tleap (WT4, neutralize, salt)

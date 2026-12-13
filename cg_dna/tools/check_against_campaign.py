@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Dev-only regression: rebuild the systems of the ηθDNA v18 benchmark
 campaign with this package and compare them, term by term, with the
 topologies that were simulated.

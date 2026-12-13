@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """v18 build chain: bundled parameters, G4 cation placement, and full builds.
 
 The full builds need tleap on PATH and a SIRAH install in $SIRAH_HOME; they

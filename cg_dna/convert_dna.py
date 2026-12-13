@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """All-atom PDB -> coarse-grained (CG) DNA PDB converter.
 
 Maps standard atomistic DNA residues (DA/DC/DG/DT) onto the eta-theta CG

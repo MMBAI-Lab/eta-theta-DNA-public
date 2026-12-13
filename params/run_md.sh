@@ -1,4 +1,9 @@
 #!/bin/bash
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
 # ηθDNA 1.0: runs one replica of a system built by build_dna.py / build_dna_protein.py, up to TARGET_NS of production.
 # Resume-safe: re-launch it and it continues from the last finished stage.
 #

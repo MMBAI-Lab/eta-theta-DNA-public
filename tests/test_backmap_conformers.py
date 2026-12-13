@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Conformer templates of the DNA backmap (B, A, syn, Z; params/backmap_dna.json).
 
 Each structure is mapped to CG beads straight from its crystal atoms (the

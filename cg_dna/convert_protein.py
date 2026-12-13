@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """All-atom PDB (DNA+protein complex) -> combined SIRAH-protein / eta-theta-DNA CG PDB.
 
 The DNA leg reuses convert_dna.py unchanged (this project's own CG-DNA

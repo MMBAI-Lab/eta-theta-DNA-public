@@ -1,3 +1,8 @@
+# ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+# Authors: Pablo D. Dans and Gabriela da Rosa
+# Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Constants of ηθDNA 1.0, the final model (developed as v18 = v18T29 + 3pB + KW4/NW4).
 
 Everything here is a frozen copy of a value used to build the 24-system
