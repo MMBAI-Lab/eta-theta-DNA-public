@@ -6,7 +6,7 @@ The parameter files carry the version of the model in their names (`etatheta-v1.
 
 ## [1.0.2] - 2026-12-13
 
-Model: ηθDNA 1.0. The parameters, the tools and the topologies they build are identical to 1.0.1.
+Model: ηθDNA 1.0. The parameters, the tools and the topologies they build are identical to 1.0.1. DOI: [10.5281/zenodo.25166428](https://doi.org/10.5281/zenodo.25166428).
 
 - Every source file starts with an authorship and license header: Pablo D. Dans and Gabriela da Rosa, GPL-3.0-or-later. The files ported in part from SIRAH Tools (`cg_backmap/nerf.py`, `cg_backmap/hydrogenate.py`, `cg_backmap/tools/extract_sirah_table.py`) also credit `sirah_vmdtk.tcl` (GPL-2.0-or-later).
 - Comments are in English throughout.

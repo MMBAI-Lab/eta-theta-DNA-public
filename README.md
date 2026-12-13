@@ -336,7 +336,7 @@ Each release is a git tag `vX.Y.Z` of this repository, archived on [Zenodo](http
 
 | Release | Model | Date | DOI | |
 |---|---|---|---|---|
-| 1.0.2 | ηθDNA 1.0 | 2026-12-13 | | authorship and license header in every source file; comments in English; parameters and tools identical to 1.0.1 |
+| 1.0.2 | ηθDNA 1.0 | 2026-12-13 | [10.5281/zenodo.25166428](https://doi.org/10.5281/zenodo.25166428) | authorship and license header in every source file; comments in English; parameters and tools identical to 1.0.1 |
 | 1.0.1 | ηθDNA 1.0 | 2026-12-12 | [10.5281/zenodo.25112701](https://doi.org/10.5281/zenodo.25112701) | A·T Hoogsteen pair on N7–N3; K⁺ (KW4) to thymine O2 at 2.80 Å; files renamed `etatheta-v1.0_<role>` |
 | 1.0.0 | ηθDNA 1.0 | 2026-11-20 | | first version, distributed through the web app; used in the benchmark simulations |
 
@@ -344,7 +344,7 @@ Each release is a git tag `vX.Y.Z` of this repository, archived on [Zenodo](http
 
 A manuscript describing ηθDNA is in preparation. Until it is published, please cite the release of this repository you used, by its DOI ([Versions](#versions)), and da Rosa *et al.* (2024):
 
-- da Rosa, G.; Grille, L.; Dans, P. D. ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and tools), version 1.0.1. Zenodo, **2026**. [doi:10.5281/zenodo.25112701](https://doi.org/10.5281/zenodo.25112701)
+- da Rosa, G.; Grille, L.; Roitberg, A. E.; Dans, P. D. ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and tools), version 1.0.2. Zenodo, **2026**. [doi:10.5281/zenodo.25166428](https://doi.org/10.5281/zenodo.25166428)
 - da Rosa, G.; Grille, L.; Dans, P. D. Ramachandran-like Conformational Space for DNA. *J. Chem. Inf. Model.* **2024**, 64 (21), 8339–8348. [doi:10.1021/acs.jcim.4c01294](https://doi.org/10.1021/acs.jcim.4c01294)
 
 [10.5281/zenodo.25112700](https://doi.org/10.5281/zenodo.25112700) is the DOI of all the versions together, and always resolves to the latest. `CITATION.cff` (**Cite this repository** on GitHub) has the same reference.
